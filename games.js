@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'prism-tactics',
+    url: '/prism-tactics/',
+    thumb: 'thumbs/prism-tactics.jpg',
+    color: '#3f6b8c',
+    genres: ['rpg', 'strategy'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-11-26',
+    title:    {"zh": "稜鏡戰記", "en": "Prism Tactics"},
+    tagline:  {"zh": "HD-2D 戰略 RPG：信念天秤決定戰役", "en": "An HD-2D tactics RPG where a vote of conviction picks the battle"},
+    about:    {"zh": "原創 HD-2D 戰略 RPG。像素角色站在立體透視模型裡，有光影、移軸景深和泛光。戰前要說服同伴再投票：表決結果決定是黎明正面突破，還是趁新月夜襲。高低差、背擊必定暴擊、同伴夾擊追擊、TP 技能、依速度排定的出手順序，火會點燃草地、冰能凍住河面、雷沿著水面傳開。所有像素美術都由程式繪製，原始碼以 MIT 授權公開。", "en": "An original HD-2D tactics RPG: pixel characters in a 3D diorama with shadows, tilt-shift and bloom. Before battle, persuade your companions and vote: a dawn assault or a new-moon night raid. Height, guaranteed back-attack crits, pincer follow-ups, TP skills and speed-based turns; fire burns grass, ice freezes the river and thunder runs through water. All pixel art is drawn by code; open source under MIT."},
+    controls: {"zh": "滑鼠左鍵選擇，右鍵或 Esc 取消，數字鍵選指令；Q/E 旋轉視角，WASD 平移，滾輪縮放，F 切換 2 倍速。", "en": "Left-click to select, right-click or Esc to cancel, number keys for commands; Q/E to rotate, WASD to pan, wheel to zoom, F for 2x speed."}
+  },
+  {
     id: 'longmen-tactics',
     url: '/longmen-tactics/',
     thumb: 'thumbs/longmen-tactics.jpg',
