@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'echo-hollow',
+    url: '/echo-hollow/',
+    thumb: 'thumbs/echo-hollow.jpg',
+    color: '#5a1414',
+    genres: ['horror', 'puzzle'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-11-27',
+    title:    {"zh": "回音鬼域", "en": "Echo Hollow"},
+    tagline:  {"zh": "全黑的恐怖遊戲：你只看得見自己腳步的回音", "en": "A horror game in total darkness: you see only the echoes of your own steps"},
+    about:    {"zh": "畫面一片漆黑。每一步都會發出聲波，聲波撞上牆面反彈，短暫勾勒出四周的模樣。住在這裡的東西也看不見，牠們靠聲音狩獵——紅色的回音是牠們的。屏住呼吸放輕腳步、拍手照亮整個房間（也讓整個房間聽見你）、丟石子把牠們引開。八個關卡，踩進水裡會濺起藍色的回音，腐朽的木板會嘎吱作響。所有聲音都由程式即時合成，戴上耳機能聽出牠們在左邊還是右邊。畫面由開源模型 Animagine XL 4.0 繪製。", "en": "The screen is pitch black. Every step sends out sound that bounces off the walls and outlines the place for a moment. The things that live here are blind too, and hunt by sound: the red echoes are theirs. Hold your breath to walk softly, clap to light a whole room (and let the whole room hear you), throw stones to lure them away. Eight levels, blue echoes in water, creaking rotten boards. Every sound is synthesized live; wear headphones to hear which side they are on. Paintings by the open model Animagine XL 4.0."},
+    controls: {"zh": "方向鍵／WASD 移動，Shift 屏息慢行，空白鍵拍手，滑鼠點擊或 E 丟石頭。手機：左下搖桿移動，右側按鈕屏息、拍手、丟石。建議戴耳機。", "en": "Arrows/WASD to move, Shift to hold your breath, Space to clap, click or E to throw a stone. Phones: stick at bottom left, buttons on the right for breath, clap and throw. Headphones recommended."}
+  },
+  {
     id: 'prism-tactics',
     url: '/prism-tactics/',
     thumb: 'thumbs/prism-tactics.jpg',
