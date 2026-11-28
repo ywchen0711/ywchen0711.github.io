@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'wulin-heroes',
+    url: '/wulin-heroes/',
+    thumb: 'thumbs/wulin-heroes.jpg',
+    color: '#5a2a10',
+    genres: ['rpg', 'action'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-11-27',
+    title:    {"zh": "武林群英傳", "en": "Wulin Heroes"},
+    tagline:  {"zh": "皇家騎士團式大地圖的暗黑風武俠 RPG：任意節點練功，108 強者、108 傳說魔物，符文、套裝、傳說裝備", "en": "A Diablo II-style wuxia RPG on a Tactics Ogre-style world map: grind any place, 108 rival heroes, 108 legendary monsters, runes, sets and uniques"},
+    about:    {"zh": "中國地圖上約一百一十個地點以道路相連：城鎮、十六大派八小派的山門、各地小門派盤據的野外、洞窟與古墓。到過的任何地點都能進去練功，每次都是新生成的戰場。江湖榜上一百零八位高手在各地遊走爭名，一百零八種傳說魔物各有屬性、大招、巢穴與專屬傳說裝備，打過的記在圖鑑裡。寶物有白、藍、黃、金色傳說，二十四種符文可鑲入有孔裝備、依序鑄成符文之語，還有八套套裝。自動練功會反覆刷怪、往前推進、回城補給。", "en": "About 110 places on a map of China joined by roads: towns, the gates of 16 great and 8 lesser sects, wild ground held by small schools, caves and tombs. Enter any place you have reached to grind on a freshly made battle map. 108 famous heroes roam and compete for renown; 108 legendary monsters each have an element, big moves, a lair and their own unique, recorded in a bestiary. Loot comes white, blue, yellow and gold, with 24 runes for sockets, 12 runewords and 8 sets. Auto-play grinds, advances and restocks in town."},
+    controls: {"zh": "大地圖：雙擊地點前往，按 Enter 進去練功．野外：左鍵移動、攻擊、撿東西．Q W E R 或右鍵施展武學．1–4 喝藥．T 回大地圖．I 背包．C 角色．K 武學樹．V 外觀．J 江湖榜．B 傳說魔物圖鑑．Z 自動練功", "en": "World map: double-click to travel, Enter to go in. Field: left click to move, attack and pick up; Q W E R or right click for skills; 1–4 potions; T back to the map; I pack, C character, K skills, V looks, J renown board, B bestiary, Z auto-play"},
+  },
+  {
     id: 'longmen-wulin',
     url: '/longmen-wulin/',
     thumb: 'thumbs/longmen-wulin.jpg',
