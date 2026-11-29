@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'prismdice',
+    url: '/prismdice/',
+    thumb: 'thumbs/prismdice.jpg',
+    color: '#c85aa0',
+    genres: ['rpg', 'strategy'],
+    devices: ['mouse', 'touch'],
+    players: '1',
+    added: '2026-11-28',
+    title:    { zh: "晶骰萌獸", en: "Prismdice" },
+    tagline:  { zh: "買怪、用怪打怪賺金幣，再擲骰子抽出更稀有的萌獸！200 隻可愛怪物、8 種屬性、5 種稀有度，越稀有越強，帶著隊伍前往越來越富饒的土地。中英雙語，iPad 可玩。", en: "Buy monsters, fight with them for coins, then roll dice for rarer ones! 200 cute monsters, eight elements, five rarities: the rarer, the stronger, so take your team to ever richer lands. Chinese and English, plays on iPad." },
+    about:    { zh: "從焰尾狐、水滴兒、葉芽寶三選一開始，到商店買下第一批夥伴，組成三隻的隊伍到晨露草原出戰。戰鬥在方塊小島上自動進行：怪物會挑自己剋得到的敵人打，每隔幾回合放出屬性招式（火會灼燒、水會回血、草治療全隊、雷連鎖、冰減速、土護盾、光治療、暗吸血），SSR 與 UR 的招式打全體。賺來的金幣可以買木、銅、銀、金、晶五種骰子，越貴越容易擲出稀有怪物，重複的會升星。八片土地各有十場戰鬥，打倒第十戰的守護獸就能前往下一片：蘑菇森林、珊瑚海岸、赤焰火山、霜晶雪原、晶石礦坑、天光神殿、幽冥深淵。最稀有的是 Q 版山海經神獸：金烏、玄武、麒麟、貔貅、燭龍、饕餮……收集滿 200 格圖鑑吧！", en: "Start with Flicktail, Droplet or Sproutling, buy your first friends in the shop and take a team of three to the Dewy Meadow. Battles play out by themselves on a little block island: each monster strikes the foe it beats and every few turns uses its element's art (fire burns, water heals itself, grass heals the team, bolt chains, ice slows, earth shields, light heals, dark drinks), and SSR and UR arts hit every foe. Spend your coins on wood, bronze, silver, gold or prism dice: the dearer the die, the rarer the monster, and duplicates raise their stars. Eight lands of ten fights each; beat the guardian of the tenth to go on to the Mushroom Wood, Coral Coast, Ember Volcano, Frost Plains, Crystal Mine, Sky Temple and Netherdeep. The rarest are the beasts of the old Chinese classics drawn small and round: the Golden Crow, Black Tortoise, Qilin, Pixiu, Torch Dragon, Taotie... fill all 200 pages of the book!" },
+    controls: { zh: "全部用點的（滑鼠或觸控）：下方分頁切換出戰、骰子、商店、我的怪物、圖鑑。戰鬥中可調 ×1／×2／×4 速度與連戰。右上角切換中文／English 與音樂。在 iPad 上可「加入主畫面」全螢幕遊玩。", en: "Everything is a tap or a click: the tabs at the bottom switch between Fight, Dice, Shop, Monsters and Book. In battle set the speed to x1, x2 or x4 and turn on Auto. Top right switches 中文 / English and the music. On iPad, Add to Home Screen to play full screen." },
+  },
+  {
     id: 'wulin-heroes',
     url: '/wulin-heroes/',
     thumb: 'thumbs/wulin-heroes.jpg',
