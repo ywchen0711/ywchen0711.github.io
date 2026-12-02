@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'starcat',
+    url: '/star-cat/',
+    thumb: 'thumbs/starcat.jpg',
+    color: '#3a3460',
+    genres: ['story', 'rpg', 'puzzle'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-01',
+    title:    { zh: "星貓記", en: "Star Cat" },
+    tagline:  { zh: "原創懸疑小說 RPG：老秀才養了一隻四十一年不老的黑貓，地板上的抓痕，竟是九百年前的星空。翻開書頁讀小說，走進故事裡調查。", en: "An original mystery novel you read and walk through: an old scholar's black cat has not aged in forty-one years, and its scratches on the floor are a map of the sky nine hundred years ago." },
+    about:    { zh: "臨江城柳巷的沈奇，天生好管閒事。鄰居賀掌櫃來求他：樓上的葉老先生養的黑貓，每夜三更在地板上刮出聲響，還會低低地「唸」著什麼。沈奇在門縫裡看見那隻額頭一點白星的黑貓，在月光下一筆一筆地刮著——那是一張星圖，畫的卻是九百年前的天空。古董鋪裡三百年前的畫、縣衙架閣庫裡發黃的舊檔、首富金家那隻見了畫像就發狂的白貓、北山上廢棄的觀星台……整部約三萬字的原創小說，以全螢幕書頁一章一章地呈現，可以往回翻頁；讀過的段落都收進「書冊」隨時重讀，全書讀完後可從標題畫面閱讀全書。書頁之間，你親自走進故事：在城裡調查、詢問、把線索記進筆記，用線索推理；夜裡跟著貓躲過巡夜的燈籠，潛入金府；用選擇化解打鬥，最後以蒐集到的線索贏下一場心神之戰。使用與隼旗戰記相同的 LPC 像素美術，五個存檔欄位，可隨處存檔。", en: "Shen Qi of Linjiang cannot leave a strange thing alone. His neighbour begs for help: the old scholar upstairs has a black cat that scratches the floor every night at the third watch, murmuring as it goes. Through a crack in the door Shen sees the cat, a white star on its brow, scratching line by line in the moonlight: a map of the stars, as the sky looked nine hundred years ago. A three-hundred-year-old painting, yellowed records in the county archive, the richest man in town and his white cat that goes wild at the sight of the painting, a ruined observatory on the north hill... The whole original novel, about thirty thousand characters, is told in full-screen book pages you can turn back; every passage read goes into the book to read again, and after the ending the whole novel opens from the title. Between the pages you walk into the story: investigate the town, gather clues and deduce with them, follow the cat past the night watch's lanterns, slip into the Jin house, settle fights with your choices, and win a final duel of minds with the clues you found. The same LPC pixel art as Falcon Banner; five save files, saving anywhere." },
+    controls: { zh: "方向鍵走動；Z / Enter 調查、交談、翻頁；↑ 上一頁；X 取消；C 打開筆記（線索、人物、書冊、存讀檔）；Shift 跑步；M 開關音樂。支援手把與手機觸控。", en: "Arrows walk; Z / Enter looks, talks and turns the page; Up turns back a page; X cancels; C opens the notebook (clues, people, the book, saves); Shift runs; M toggles music. Gamepad and touch work." }
+  },
+  {
     id: 'falconbanner',
     url: '/falcon-banner/',
     thumb: 'thumbs/falconbanner.jpg',
