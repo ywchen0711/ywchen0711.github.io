@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'moonlit-masquerade',
+    url: '/moonlit-masquerade/',
+    thumb: 'thumbs/moonlit-masquerade.jpg',
+    color: '#c8372d',
+    genres: ['board', 'strategy'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-03',
+    title:    { zh: "月下戲面", en: "Moonlit Masquerade" },
+    tagline:  { zh: "撲克牌型 × 戲曲面具的八夜挑戰", en: "Poker hands and opera masks, eight nights to survive" },
+    about:    { zh: "用撲克牌型拿分：籌碼乘上倍率。在夜市收集 41 種戲曲面具、用星宿升級牌型、用符咒改造手牌，撐過八個夜晚與各種頭目規則，最後挑戰月蝕之夜。", en: "Score poker hands as chips times mult. Collect 41 opera masks at the night market, level up hands with constellations, reshape your cards with talismans, and outlast eight nights of boss rules up to the final Eclipse." },
+    controls: { zh: "點選最多 5 張牌，按「出牌」或「棄牌」；點面具可移動或賣出。鍵盤：1–8 選牌、Enter 出牌、D 棄牌、S 排序。", en: "Tap up to 5 cards, then Play or Discard; tap a mask to move or sell it. Keyboard: 1–8 select, Enter play, D discard, S sort." }
+  },
+  {
     id: 'josh-jasper-ski',
     url: '/josh-jasper-ski/',
     thumb: 'thumbs/josh-jasper-ski.jpg',
