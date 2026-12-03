@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'josh-jasper-ski',
+    url: '/josh-jasper-ski/',
+    thumb: 'thumbs/josh-jasper-ski.jpg',
+    color: '#2f6fe4',
+    genres: ['sports', 'racing'],
+    devices: ['keyboard', 'touch'],
+    players: '1-2',
+    added: '2026-12-03',
+    title:    { zh: "Josh & Jasper 滑雪大衝刺", en: "Josh & Jasper Ski Dash" },
+    tagline:  { zh: "衝下雪山、飛越跳台，別被雪怪噗噗追上！", en: "Race downhill, fly off ramps, and outrun Snorble!" },
+    about:    { zh: "和 Josh 或 Jasper 一起滑雪：閃過大樹和雪人、撿金幣星星、在跳台上轉圈後空翻。有越滑越快的無盡雪山（雪怪噗噗在後面追）、三條旗門賽道（最後一條有雪崩），還能兩人分割畫面對戰。", en: "Ski as Josh or Jasper: dodge trees and snowmen, grab coins and stars, and spin or backflip off ramps. Play an endless run with Snorble the snow creature on your tail, three slalom courses (the last one has an avalanche), or a split-screen race for two." },
+    controls: { zh: "← → / A D 轉彎，↓ / S 加速，↑ / W / 空白鍵 跳（空中：左右＝旋轉、跳＝後空翻、下＝抓板）。雙人：P1 用 WASD，P2 用方向鍵。手機：畫面按鈕，或左右拖曳轉彎、點一下跳。", en: "← → / A D steer, ↓ / S tuck, ↑ / W / Space jump (in the air: left/right spin, jump backflip, down grab). Two players: P1 WASD, P2 arrow keys. Phone: on-screen buttons, or drag to steer and tap to jump." }
+  },
+  {
     id: 'monster-gallery',
     url: '/monster-gallery/',
     thumb: 'thumbs/monster-gallery.jpg',
