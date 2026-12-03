@@ -95,6 +95,20 @@ window.GAMES = [
     controls: {"zh": "左鍵移動、攻擊、撿東西（按住持續走）．Q W E R 或右鍵施展武學．K 武學樹．1–4 喝藥．I 背包．C 角色．Tab 地圖．T 回城．Z 自動練功．O 自動設定．滾輪縮放", "en": "Left click to move, attack and pick up (hold to keep walking) · Q W E R or right click for skills · K skill tree · 1-4 potions · I inventory · C character · Tab map · T town portal · Z auto-play · O auto settings · wheel to zoom"}
   },
   {
+    id: 'echo-breakout',
+    url: '/echo-breakout/',
+    thumb: 'thumbs/echo-breakout.jpg',
+    color: '#3a1414',
+    genres: ['horror', 'puzzle'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-02',
+    title:    {"zh": "回音鬼域：破獄", "en": "Echo Hollow: Breakout"},
+    tagline:  {"zh": "全黑的第一人稱越獄：撬鎖、躲櫃子、趁鐘響時走、躲開探照燈、逃過上漲的水和典獄長", "en": "A first-person prison break in total darkness: pick locks, hide in lockers, move under the bell, dodge searchlights, outrun the flood and the warden"},
+    about:    {"zh": "回音鬼域的續作。一座建在鬼域上的監獄，看守都沒有眼睛，只靠聲音。你看不見任何東西，每一步的回音才勾勒出四周。十個手工設計的關卡各有玩法：在牢房找湯匙撬開自己的門；囚區的獄卒提燈巡邏，聽見聲音就吹哨，警戒滿了整座監獄都會醒來，只能躲進櫃子；鐘樓的爛木板一踩就叫，要趁大鐘響時走；犬舍的獵犬循氣味追蹤，走進水裡能洗掉氣味；水牢的水從下往上漲，被淹到就完了；採石場的探照燈來回掃，鑽機轟隆時腳步聲聽不見；停屍間的影子在你安靜時靠近；典獄長之塔要偷制服、撬開六道鎖的金庫；下水道裡典獄長一路追來；最後在警鈴聲中拉下三根拉桿，衝出大門。救出的六個獄友各能清除一種障礙。所有聲音都由程式即時合成，建議戴耳機。中英雙語。", "en": "The sequel to Echo Hollow. A prison built over the Hollow, guarded by things with no eyes that hunt by sound. You see nothing: only the echoes of your steps outline the place around you. Ten hand-drawn levels, each with its own trick: find a spoon and pick your own cell; jailers with lanterns blow their whistles at any sound, and when the alarm fills the whole prison wakes and you must hide in a locker; the bell tower's rotten floor cries out unless the great bell is ringing; hounds follow your scent until water washes it away; the water cells flood from the bottom up; searchlights sweep the quarry while the drills cover your steps; in the morgue the shade comes while you are quiet; steal a uniform and crack the warden's six-pin vault; the warden chases you through the sewers; and at the wall, with the bells ringing, three levers raise the gate. Six inmates you free each clear one kind of obstacle. Every sound is synthesized live; wear headphones. In English and Chinese."},
+    controls: {"zh": "點一下畫面後用滑鼠看四周，WASD 移動，Shift 屏息慢行，空白鍵跳躍／撬鎖，Q 或右鍵拍手，滑鼠點擊或 E 丟石頭。走向上鎖的門就能撬鎖，站進櫃子不動就能躲。手機：左下搖桿移動、拖曳畫面轉頭，右側按鈕屏息、跳（撬鎖）、拍手、丟石。", "en": "Click the view and look with the mouse, WASD to walk, Shift to hold your breath, Space to jump or work a lock, Q or right click to clap, click or E to throw a stone. Walk into a locked door to pick it; stand still in a locker to hide. Phones: stick at bottom left, drag to look, buttons on the right for breath, jump (and locks), clap and throw."}
+  },
+  {
     id: 'echo-hollow',
     url: '/echo-hollow/',
     thumb: 'thumbs/echo-hollow.jpg',
