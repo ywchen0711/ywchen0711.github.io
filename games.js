@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'monster-gallery',
+    url: '/monster-gallery/',
+    thumb: 'thumbs/monster-gallery.jpg',
+    color: '#1c1a26',
+    genres: ['art', 'rpg'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-03',
+    title:    { zh: "怪物圖庫", en: "Monster Gallery" },
+    tagline:  { zh: "二十隻原創 RPG 怪物：十隻圓滾可愛的勇者風、十隻細緻陰暗的幻想風，每隻都有原圖、去背圖和像素戰鬥圖，可以自由用在遊戲裡。", en: "Twenty original RPG monsters: ten round, bright cartoon ones and ten dark, detailed fantasy ones, each as a painting, a cut-out and a pixel battle sprite, free to use in games." },
+    about:    { zh: "給將來的遊戲用的怪物素材庫。勇者風：果凍芽、菇菇長槍兵、蝠翼貓、岩包子、小火精、咬咬寶箱、骷髏劍童、章魚法師、樹墩仔、噗噗龍；幻想風：奇美拉、深淵海蛇、鐵甲魔像、骨龍、食人花、獅鷲、冥府收魂者、雷鳥、冥府魔將、晶甲巨蟹。全部是原創設計，用開源模型 Animagine XL 4.0 在本機繪製，rembg 去背。每隻怪物有 1024 像素的原圖、透明背景的去背 PNG，以及 96～128 像素、32 色的像素戰鬥圖（另附放大三倍版）。圖片以 CC0 釋出，免費或付費遊戲都能用。", en: "A store of monsters for future games. Cartoon: Jellybud, Mushpike, Batcat, Rockbun, Emberkin, Chestnip, Bonetot, Inkmage, Stumpling, Puffwyrm. Fantasy: Chimera, Abyssal Serpent, Iron Golem, Bone Drake, Man-eater Bloom, Griffin, Soulreaper, Stormbird, Hell Knight, Crystal Crab. All original designs, painted on a local GPU with the open model Animagine XL 4.0 and cut out with rembg. Each comes as a 1024 px painting, a transparent cut-out PNG, and a 96-128 px, 32-colour pixel battle sprite (with a 3x copy). The pictures are CC0: use them in any game, free or sold." },
+    controls: { zh: "上方按鈕切換勇者風／幻想風，以及原圖、去背、像素三種檢視；點圖片放大，卡片下方可以下載。", en: "The buttons at the top switch between the two looks and between painting, cut-out and pixel views; click a picture to enlarge it; download links are under each card." }
+  },
+  {
     id: 'starcat',
     url: '/star-cat/',
     thumb: 'thumbs/starcat.jpg',
