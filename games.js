@@ -305,6 +305,20 @@ window.GAMES = [
     controls: { zh: "方向鍵／WASD 移動；Z / Enter 決定、對話、調查；X 取消（在地圖上按住可跑步）；C / Tab 開選單；M 開關音樂。戰鬥中用方向鍵選指令和目標。支援手把與手機觸控。", en: "Arrows / WASD move; Z / Enter confirms, talks and searches; X cancels (hold it to run); C / Tab opens the menu; M toggles music. In battle use the arrows to pick commands and targets. Gamepad and touch work." }
   },
   {
+    id: 'ashenvow2',
+    url: '/ashen-vow-2/',
+    thumb: 'thumbs/ashenvow2.jpg',
+    color: '#a83818',
+    genres: ['rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-02',
+    title:    { zh: "灰誓騎士Ⅱ 誓火之海", en: "The Ashen Vow II: The Oathfire Sea" },
+    tagline:  { zh: "《灰誓騎士》續作：渡過發紅光的誓火之海，在南方大陸對抗用「誓燼」逼人守誓的白盟。十章新劇情、四位新同伴（盜賊、魔物學者、遊俠、誓約騎士）、偷竊與魔物技、頭部裝備與精煉、重建村莊、釣魚、自動練功。中英雙語。", en: "The sequel to The Ashen Vow: cross the glowing Oathfire Sea and stand against a Concord that binds people with burning oath-embers. Ten new chapters, four new friends (a thief, a beast scholar, a ranger, an oath knight), Steal and Lore, helmets and refining, a village to rebuild, fishing and auto-training. Chinese and English." },
+    about:    { zh: "鐘鳴村的鐘聲響過三年後，紅色的燼月熄滅了，碎片卻落進南方的海，讓整片海在夜裡發紅。南方大陸奧倫由「白盟」統治：每個人手裡都被放進一顆「誓燼」，違背誓言就會化成灰。當一艘滿載灰色人像的船漂進紅隼港，船艙裡只剩一個活人——誓燼裂了一道縫的小偷瑟拉——曾經奉命燒掉村子的曙光騎士海爾，決定和她一起南下。新同伴：會偷竊的瑟拉、用魔物技戰鬥的學者歐文、在後排也能全力射箭的遊俠蘿溫、以體力換取力量的誓約騎士凱德；朵琳、塔爾、蜜兒、奈菈、布琳、伊爾賽也會陸續歸隊。新增頭部裝備欄、裝備精煉 +1～+5、倒數致命的「灰化」狀態、重建被燒毀的避風村、釣魚小遊戲、鬥技場，以及選單裡的自動練功。畫面延續原作的 8 位元風格，並加入天氣、夜晚燈光、新地區與新怪物。", en: "Three years after the bell of Belltoll, the red Ember has gone out, but its pieces fell into the southern sea, and the sea glows at night. The southern continent of Auren is ruled by the Pale Concord, which sets an oath-ember in every hand: break your oath and you turn to ash. When a ship of grey statues drifts into Kestrel with one living stowaway, Sela, a thief whose ember has cracked, Hale, the Dawn Knight who once burned a village on an order, sails south with her. New friends: Sela, who steals; Owen, a scholar who fights with monster skills; Rowan, a ranger who shoots at full strength from the back row; Cade, an oath knight who pays for power in HP; and Dorrin, Tal, Miel, Nyra, Brin and Ilse return. New: a head slot, refining from +1 to +5, the deadly Ashen countdown, a burned village to rebuild, fishing, an arena and auto-training from the menu. The look stays 8-bit, with weather, night lights, new lands and new monsters." },
+    controls: { zh: "方向鍵／WASD 移動；Z / Enter 決定、對話；X 取消（在地圖上按住可跑步，戰鬥中按住可逃跑）；C / Tab 開選單（選單裡有自動練功，練功時按 C 停止）；戰鬥中選指令時按 ← 換排、→ 防禦；M 開關音樂。支援手把與手機觸控。", en: "Arrows / WASD move; Z / Enter confirms and talks; X cancels (hold it to run on the map, or to flee a battle); C / Tab opens the menu (Auto-Train is there; press C to stop it); in battle press Left to change rows or Right to guard; M toggles music. Gamepad and touch work." }
+  },
+  {
     id: 'ashenvow',
     url: '/ashen-vow/',
     thumb: 'thumbs/ashenvow.jpg',
