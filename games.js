@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'last-rank',
+    url: '/last-rank/',
+    thumb: 'thumbs/last-rank.jpg',
+    color: '#3a2f5c',
+    genres: ['strategy', 'puzzle'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-03',
+    title:    { zh: "孤卒遠行", en: "Last Rank" },
+    tagline:  { zh: "一個兵，穿越無盡的棋盤世界", en: "A lone pawn crosses an endless chess world" },
+    about:    { zh: "原創西洋棋 Roguelike：在霧中的棋盤世界前進，學會新步法，打倒並招募奇妙的童話與怪物棋子，挑戰口袋次元與巨大首領，走到世界的底線。", en: "An original chess roguelike: walk a fog-covered chess world, learn new moves, defeat and recruit strange fairy and monster pieces, brave pocket dimensions and giant bosses, and reach the last rank of the world." },
+    controls: { zh: "點選棋子再點目的地；方向鍵移動、Enter 選擇、U 悔棋、W 按兵不動、T 危險格、A 軍隊、R 遺物、Esc 暫停", en: "Tap a piece, then its destination. Arrows move, Enter selects, U undo, W wait, T threats, A army, R relics, Esc pause" }
+  },
+  {
     id: 'slime-siege',
     url: '/slime-siege/',
     thumb: 'thumbs/slime-siege.jpg',
