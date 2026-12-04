@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'wuxing-tamer',
+    url: '/wuxing-tamer/',
+    thumb: 'thumbs/wuxing-tamer.jpg',
+    color: '#7a3ad8',
+    genres: ['rpg', 'strategy'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-03',
+    title:    { zh: "五行靈獸錄", en: "Wuxing Tamer" },
+    tagline:  { zh: "收服、培育、合成一百二十隻靈獸，打倒六大魔王", en: "Tame, raise and fuse 120 monsters; defeat the six demon lords" },
+    about:    { zh: "3D 靈獸收服冒險：走遍金木水火土風六大區域，用靈符收服野生靈獸、回合制戰鬥中善用五行相剋，在合成祭壇創造新靈獸，取回六枚靈印、挑戰冥府魔將，並填滿一百二十隻的圖鑑。", en: "A 3D monster-taming adventure: roam six element regions, tame wild monsters with talismans, use the five-element chart in turn-based battles, fuse new monsters at the altar, recover six seals to face the Hell Knight, and fill a book of 120." },
+    controls: { zh: "WASD／方向鍵移動、Shift 快跑、Q/E 或拖曳轉視角、空白鍵互動、Esc 選單；手機用左下搖桿、拖曳轉視角、按鈕互動。戰鬥時點選技能與目標。", en: "WASD/arrows to move, Shift to run, Q/E or drag to turn, Space to act, Esc for the menu; on phones use the stick at the lower left, drag to turn, tap the button to act. In battle tap a skill and a target." }
+  },
+  {
     id: 'moonlit-masquerade',
     url: '/moonlit-masquerade/',
     thumb: 'thumbs/moonlit-masquerade.jpg',
