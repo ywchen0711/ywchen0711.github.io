@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'slime-tamer',
+    url: '/slime-tamer/',
+    thumb: 'thumbs/slime-tamer.jpg',
+    color: '#5ac8a0',
+    genres: ['rpg', 'strategy'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-04',
+    title:    { zh: "史萊姆馴養師：晃晃之門", en: "Slime Tamer: The Wobble Gates" },
+    tagline:  { zh: "收集、培育、融合兩百隻 3D 史萊姆", en: "Collect, raise and fuse 200 cartoon 3D slimes" },
+    about:    { zh: "果凍谷的晃晃之心被靜止之主打碎成九塊，九道晃晃之門在山谷各處打開。身為新手馴養師，和史萊姆夥伴深入每道門的隨機 3D 迷宮，三對三回合制戰鬥、邀請野生史萊姆加入、在融合神殿創造新史萊姆，填滿兩百隻的圖鑑。", en: "The Stillness Lord cracked Jellyvale's Wobble Heart into nine shards and nine Wobble Gates opened. As a new tamer, take your slime partners through each gate's generated 3D maze: three-on-three turn-based battles, scout wild slimes, fuse new ones at the shrine and fill a book of 200." },
+    controls: { zh: "WASD／方向鍵移動，或點地面、按住拖曳行走；碰到野生史萊姆開始戰鬥，戰鬥中點選指令。", en: "WASD/arrows to move, or tap or drag on the ground; touch a wild slime to fight, then tap commands in battle." }
+  },
+  {
     id: 'last-rank',
     url: '/last-rank/',
     thumb: 'thumbs/last-rank.jpg',
