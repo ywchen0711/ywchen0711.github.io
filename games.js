@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'moonshadow2',
+    url: '/moonshadow-castle-2/',
+    thumb: 'thumbs/moonshadow2.jpg',
+    color: '#4a1a7a',
+    genres: ['action', 'rpg'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-04',
+    title:    { zh: '月影城 II：蝕月安魂曲', en: 'Moonshadow Castle II: Eclipse Requiem' },
+    tagline:  { zh: '月影城的續作：百年後黑月再現，路西安的曾孫闖入從湖底升起的新城堡。368 個房間＋逆轉城、109 種怪物、30 個魔王。', en: 'The sequel: a hundred years on the moon turns black again, and Lucien’s great-grandson enters a new castle risen from the lake. 368 rooms plus a Reversed Castle, 109 monsters, 30 bosses.' },
+    about:    { zh: '一百年前路西安打倒伯爵，月影城沉入湖底；今夜黑月再現，蝕月聖歌隊讓一座更高的城堡從湖底升起。扮演他的曾孫羅文，探索 20 個區域、368 個相連的房間（骸骨地下墓、沉沒禮拜堂、星象圖書館、齒輪尖塔、鏡之迴廊、幻影歌劇院、古代水道……），用八種聖遺物打開新路線，打倒蝕月主教莫爾丹，再用蝕月之瞳進入逆轉城挑戰無月之王。保留一代的全部規則：暗黑破壞神式寶物（134 件暗金、8 套套裝、寶石鑲嵌、賭博、倉庫）、強敵型態與圖鑑。美術採用開放授權的 Gothicvania 等像素素材，配樂是 28 首開放授權的管弦、管風琴與合唱曲。', en: 'A hundred years ago Lucien struck down the Count and Moonshadow Castle sank beneath the lake. Tonight the moon turns black again, and the Eclipse Choir raises a taller castle from the water. Play his great-grandson Rowan through 20 areas and 368 connected rooms, including the Ossuary, Sunken Chapel, Astral Library, Gear Spire, Hall of Mirrors, Phantom Theater and Ancient Aqueduct. Eight relics open new paths. Defeat Bishop Mordain, then take the Eye of the Eclipse into the Reversed Castle and face the Moonless King. All of the first game’s rules carry over: Diablo II style loot (134 uniques, 8 sets, sockets, gambling, a stash), elite forms and the gallery. The pixel art comes from open-licence packs such as Gothicvania, and the score is 28 open-licence orchestral, organ and choir tracks.' },
+    controls: { zh: '←→ 移動 · ↓ 蹲 · Z 跳 · X 攻擊 · ↑+X / C 副武器 · A 後跳 · S 蝙蝠 · D 霧化 · Enter 選單 · M 地圖 · 手機有虛擬搖桿與按鈕', en: '←→ move · ↓ crouch · Z jump · X attack · ↑+X / C sub-weapon · A backdash · S bat · D mist · Enter menu · M map · on-screen stick and buttons on phones' }
+  },
+  {
     id: 'slime-tamer',
     url: '/slime-tamer/',
     thumb: 'thumbs/slime-tamer.jpg',
