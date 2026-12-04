@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'slime-siege',
+    url: '/slime-siege/',
+    thumb: 'thumbs/slime-siege.jpg',
+    color: '#ff7ab8',
+    genres: ['strategy', 'action'],
+    devices: ['keyboard', 'touch'],
+    players: '1-2',
+    added: '2026-12-03',
+    title:    { zh: "萌怖史萊姆攻防", en: "Slime Siege" },
+    tagline:  { zh: "可愛軍 vs 恐怖軍，3D 史萊姆推線大對決！", en: "Cute vs creepy: push the line with 3D slimes!" },
+    about:    { zh: "從自己的基地派出 3D 卡通史萊姆，推進戰線、打倒對方的基地。可愛軍和恐怖軍各有 3 章 24 關的冒險（每章最後是巨大頭目），還能收集、升級近 200 隻史萊姆，或兩個人用同一台裝置對戰。", en: "Summon cartoon 3D slimes from your base, push the line and knock down the enemy base. The cute squad and the creepy crew each get a 24-stage campaign with giant bosses; collect and level up almost 200 slimes, or battle a friend on one device." },
+    controls: { zh: "點卡片或按 1–0 出兵，W 升級錢包，空白鍵發射大砲，拖曳或 ← → 看戰場，P 暫停，F 加速。雙人：玩家 1 用 1–0／Z／X，玩家 2 用 Q–P／N／M。", en: "Tap a card or press 1–0 to deploy, W wallet, Space cannon, drag or ← → to look, P pause, F speed. 2 players: P1 uses 1–0/Z/X, P2 uses Q–P/N/M." }
+  },
+  {
     id: 'wuxing-tamer',
     url: '/wuxing-tamer/',
     thumb: 'thumbs/wuxing-tamer.jpg',
