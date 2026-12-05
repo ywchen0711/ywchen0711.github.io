@@ -34,8 +34,8 @@ window.GAMES = [
     players: '1',
     added: '2026-12-04',
     title:    { zh: '劍氣', en: 'Sword Qi' },
-    tagline:  { zh: '月影城 II 美術的 15 秒武俠短片：劍客刀扛肩上，念出「恩怨難以改　取命百步內」，一道劍氣斬落敵首。', en: 'A 15-second wuxia short in Moonshadow Castle II art: blade on his shoulder, the swordsman speaks one line, and a single sword-qi cut takes the soldier’s head.' },
-    about:    { zh: '月夜墓園，銀髮劍客把刀扛在肩上、手握刀柄，骷髏小兵步步逼近。黑邊滑入、鏡頭推近，「恩怨難以改　取命百步內」以直書書法逐字浮現並蓋上印章；刀身一閃、眼神泛紅，揮出一道藍色劍氣，定格、震動，片刻寂靜後敵首落地。美術取自月影城 II 的開放授權像素素材，配樂為 CC-BY 的 “Crypt”。', en: 'A moonlit graveyard. The silver-haired swordsman rests his blade on his shoulder, hand on the hilt, as a skeleton soldier walks up. Black bars slide in, the camera closes in, and 「恩怨難以改　取命百步內」 appears in vertical calligraphy with a seal. A glint on the blade, a red flash in his eye, a blue crescent of sword qi, a freeze and a shake, a beat of silence, and the head falls. Art from Moonshadow Castle II’s open-licence pixel packs; music is the CC-BY track “Crypt”.' },
+    tagline:  { zh: '月影城 II 美術的 15 秒武俠短片：劍客背對敵人、劍插土中，邊念「恩怨難以改　取命百步內」邊拔劍扛上肩，轉身一道劍氣斬落敵首。', en: 'A 15-second wuxia short in Moonshadow Castle II art: back to the soldier, the swordsman draws his planted sword onto his shoulder as he speaks, then spins round and a single sword-qi cut takes the head.' },
+    about:    { zh: '月夜墓園，銀髮劍客背對骷髏小兵，手按插在土裡的劍。黑邊滑入、鏡頭推近，「恩怨難以改　取命百步內」以直書書法逐字浮現並蓋上印章，他邊念邊把劍拔出、扛上肩頭；刀身一閃、眼神泛紅，猛然轉身揮出一道藍色劍氣，定格、震動，片刻寂靜後敵首落地。美術取自月影城 II 的開放授權像素素材，配樂為 CC-BY 的 “Crypt”。', en: 'A moonlit graveyard. The silver-haired swordsman stands with his back to a skeleton soldier, hand on the sword planted in the earth. Black bars slide in, the camera closes in, and as 「恩怨難以改　取命百步內」 appears in vertical calligraphy with a seal he draws the blade out and lays it on his shoulder. A glint, a red flash in his eye, he spins round: a blue crescent of sword qi, a freeze and a shake, a beat of silence, and the head falls. Art from Moonshadow Castle II’s open-licence pixel packs; music is the CC-BY track “Crypt”.' },
     controls: { zh: '點擊播放即可觀看 · 結尾可按「再看一次」· 右上角可靜音', en: 'Tap to play and watch · Replay at the end · mute button top right' },
   },
   {
