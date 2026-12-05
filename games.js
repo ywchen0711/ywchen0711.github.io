@@ -27,7 +27,7 @@ window.GAMES = [
   {
     id: 'jianghuroads',
     url: '/jianghu-roads/',
-    thumb: 'thumbs/jianghuroads.jpg?v=1',
+    thumb: 'thumbs/jianghuroads.jpg?v=2',
     color: '#c8342a',
     genres: ['action', 'rpg', 'story'],
     devices: ['keyboard', 'touch'],
