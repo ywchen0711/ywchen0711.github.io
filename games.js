@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'cloudbreak',
+    url: '/cloudbreak/',
+    thumb: 'thumbs/cloudbreak.jpg?v=1',
+    color: '#d8602a',
+    genres: ['action', 'sports'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-04',
+    title:    { zh: '破雲戰機', en: 'Cloudbreak' },
+    tagline:  { zh: '駕駛 F-16V、經國號、幻象 2000 在台灣北部上空 3D 空戰：機砲、紅外線與雷達飛彈、熱焰彈。', en: 'Dogfight over northern Taiwan in the F-16V, Ching-kuo and Mirage 2000: guns, IR and radar missiles, flares.' },
+    about:    { zh: '從「桃園機場降落」的飛行引擎改造的戰鬥機遊戲。真實的 G 力與失速、後燃器、鎖定音、飛彈警告與熱焰彈；六個任務：機砲纏鬥訓練、二對二、攔截越過海峽的無人機、保衛桃園機場對抗巡弋飛彈、紅隼狼群，以及和敵方王牌「幽靈」的一對一決鬥，另有自由空戰。有僚機、雷達幕、追蹤／駕駛艙／看目標視角和擊落鏡頭。', en: 'A fighter game built from the Taoyuan Landing flight engine. Real G and stalls, afterburner, lock tones, missile warnings and flares; six missions: guns training, two versus two, a drone intercept over the strait, defending Taoyuan Airport from cruise missiles, a Kestrel wolf pack, and a duel with the enemy ace Wraith, plus a free fight. Wingmen, a radar scope, chase, cockpit and target cameras, and kill cams.' },
+    controls: { zh: 'S/↓ 拉桿 · W/↑ 推桿 · A/D 滾轉 · R/F 油門（到底＝後燃器）· 空白鍵 機砲 · X 飛彈 · V 換武器 · T 換目標 · Z 熱焰彈 · C 視角 · 手機有搖桿、油門與武器按鈕', en: 'S/↓ pull · W/↑ push · A/D roll · R/F throttle (max = afterburner) · Space gun · X missile · V weapon · T target · Z flares · C camera · touch stick, throttle and weapon buttons on phones' },
+  },
+  {
     id: 'moonshadow2',
     url: '/moonshadow-castle-2/',
     thumb: 'thumbs/moonshadow2.jpg?v=4',
