@@ -35,8 +35,8 @@ window.GAMES = [
     added: '2026-12-05',
     title:    { zh: '天宇江湖路', en: 'Tianyu Roads' },
     tagline:  { zh: '身藏天地兩卷書，一路走過天宇五嶽。', en: 'One red scroll against the Space-Time Wall: a 天宇布袋戲 fan pixel RPG.' },
-    about:    { zh: '天宇布袋戲同人像素武俠橫向動作 RPG。扮演紅雲驕子兩卷書，背負天地二書卷、手執書捲，從東海白沙渡出發，走過南嶽、北嶽、中嶽、西嶽與不毛曠地，識破假地皇伏駝，直抵時空長城，與師兄藍霞卜萬年一決。另有造天筆、秋八月、東方孤行、披雪飛、悟刀生可選。非官方同人作品，人物屬天宇布袋戲。', en: 'An unofficial fan edition of Jianghu Roads with characters from the Taiwanese puppet show 天宇布袋戲: play 兩卷書 with his book scroll, face the five lords of the peaks, and end the Space-Time Wall’s strategist 藍霞.' },
-    controls: { zh: '←→ 移動 · K 跳 · J 攻擊（三連擊）· L 閃身 · I 氣招 · ↓+J / ↓+I 招式 · E 交談 · U 藥 · Esc 選單 · M 地圖 · 支援手把 · 手機橫向有搖桿與 攻 跳 閃 氣 談', en: '←→ move · K jump · J attack (3-hit combo) · L dodge · I qi technique · ↓+J / ↓+I techniques · E talk · U medicine · Esc menu · M map · gamepad supported · touch stick and buttons in landscape' },
+    about:    { zh: '天宇布袋戲同人像素武俠橫向動作 RPG。扮演紅雲驕子兩卷書，背負天地二書卷、手執書捲，從東海白沙渡出發，走過南嶽、北嶽、中嶽、西嶽與不毛曠地，識破假地皇伏駝，直抵時空長城（招架、反彈魔王大招），與師兄藍霞卜萬年一決。另有造天筆、秋八月、東方孤行、披雪飛、悟刀生可選。非官方同人作品，人物屬天宇布袋戲。', en: 'An unofficial fan edition of Jianghu Roads with characters from the Taiwanese puppet show 天宇布袋戲: play 兩卷書 with his book scroll, face the five lords of the peaks, and end the Space-Time Wall’s strategist 藍霞.' },
+    controls: { zh: '←→ 移動 · K 跳 · J 攻擊（三連擊）· L 閃身 · I 氣招 · O 防禦（被打中前一瞬間按＝招架，可反彈飛行招式）· ↓+J / ↓+I 招式 · E 交談 · U 藥 · Esc 選單 · M 地圖 · 手把 LT/RT 防禦 · 手機橫向：搖桿＋攻 跳 閃 氣 架 談', en: '←→ move · K jump · J attack (3-hit combo) · L dodge · I qi technique · O guard (tap just before a hit to parry and reflect projectiles) · ↓+J / ↓+I techniques · E talk · U medicine · Esc menu · M map · gamepad LT/RT guard · touch: stick + 攻 跳 閃 氣 架 談 (landscape)' },
   },
   {
     id: 'jianghuroads',
