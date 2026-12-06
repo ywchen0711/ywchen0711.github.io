@@ -1661,7 +1661,7 @@ window.GAMES = [
   {
     id: 'moonshadow',
     url: '/moonshadow-castle/',
-    thumb: 'thumbs/moonshadow.jpg?v=1',
+    thumb: 'thumbs/moonshadow.jpg?v=2',
     color: '#6a2ab0',
     genres: ['action', 'rpg'],
     devices: ['keyboard', 'touch'],
