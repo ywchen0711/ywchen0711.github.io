@@ -27,7 +27,7 @@ window.GAMES = [
   {
     id: 'diamondduel',
     url: '/DiamondDuel/',
-    thumb: 'thumbs/diamondduel.jpg?v=1',
+    thumb: 'thumbs/diamondduel.jpg?v=2',
     color: '#1f6f3a',
     genres: ['sports'],
     devices: ['keyboard', 'touch'],
