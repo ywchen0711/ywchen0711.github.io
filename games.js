@@ -27,7 +27,7 @@ window.GAMES = [
   {
     id: 'longmenturns',
     url: '/longmen-turns/',
-    thumb: 'thumbs/longmenturns.jpg?v=1',
+    thumb: 'thumbs/longmenturns.jpg?v=2',
     color: '#2b4f7a',
     genres: ['rpg', 'story'],
     devices: ['keyboard', 'touch'],
