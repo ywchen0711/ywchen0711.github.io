@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'rowdyrun',
+    url: '/RowdyRun/',
+    thumb: 'thumbs/rowdyrun.jpg?v=1',
+    color: '#e0602a',
+    genres: ['sports', 'action'],
+    devices: ['keyboard', 'touch'],
+    players: '1-2',
+    added: '2026-12-06',
+    title:    { zh: '爆笑大亂跑', en: 'Rowdy Run' },
+    tagline:  { zh: '一邊賽跑一邊打架的搞笑跨城大亂跑', en: 'A slapstick cross-town race where brawling is allowed' },
+    about:    { zh: '四名選手橫越市場、屋頂、河邊、校園與山坡，邊跑邊出拳踢腿、抓人丟人，撿起垃圾桶、香蕉、奶油派和橡皮雞當武器。八名搞笑角色各有必殺技，麥克風阿伯即時講評，賽後頒發「最多次跌倒」「最會丟雞」等爆笑獎項。單場賽、五站大賽，或兩人同機對戰。', en: 'Four racers dash through a market, across rooftops, over a river, through a schoolyard and up a hill, punching, kicking, grabbing and throwing each other, and hurling trash cans, bananas, pies and rubber chickens. Eight silly racers with special moves, a live commentator, and joke awards at the finish. Single races, a five-course Grand Race, or two players on one device.' },
+    controls: { zh: '方向鍵/WASD 移動與換道 · J 拳 · K 腳 · L/空白 跳 · U 抓／撿／丟 · Shift 衝刺 · I 必殺 · Esc 暫停。雙人：1P 用 WASD+F/G/H/R，2P 用方向鍵+數字鍵。支援手把與觸控（手機請橫放）。', en: 'Arrows/WASD move and change lanes · J punch · K kick · L/Space jump · U grab/pick up/throw · Shift sprint · I special · Esc pause. Two players: 1P WASD+F/G/H/R, 2P arrows+numpad. Gamepad and touch supported (phones in landscape).' },
+  },
+  {
     id: 'cloudbreak',
     url: '/cloudbreak/',
     thumb: 'thumbs/cloudbreak.jpg?v=1',
