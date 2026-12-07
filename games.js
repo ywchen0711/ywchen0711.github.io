@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'piliroster',
+    url: '/pili-roster/',
+    thumb: 'thumbs/piliroster.jpg?v=1',
+    color: '#6e2228',
+    genres: ['art'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-07',
+    title:    { zh: '霹靂點將錄・像素譜', en: 'Pili Pixel Roster' },
+    tagline:  { zh: '霹靂金光到霹靂狂刀 30 位人物的八方向像素精靈與絕招動畫圖鑑，可在石庭中走動試招，附遊戲用圖集。', en: '30 characters of 霹靂布袋戲 as 8-direction top-down pixel sprites with named moves, a walk-around preview and game-ready atlases.' },
+    about:    { zh: '霹靂布袋戲同人像素圖鑑：素還真、一頁書、葉小釵、亂世狂刀、崎路人、黑白郎君、鬼王棺……霹靂金光到霹靂狂刀（1988–1993）共 30 位人物，依陣營分類。每位都有八個方向的待機、行走、奔跑、兩式攻擊、三到四招絕招、守勢、閃避、受擊與倒下動畫，站在燈籠照亮的石庭中以法線貼圖動態打光，施展絕招時浮現書法招式卡；切到走動模式就能像動作 RPG 一樣走跑、出招、閃避。另有 22 場重要戰役的時間軸。資料未載的配色列為「配色推測」，自擬招式另有標示。每人一張圖集、法線貼圖與 JSON，可直接用於 Phaser 或 Godot。非官方同人作品，人物屬霹靂國際多媒體（黃強華・黃文擇），像素圖以 PixelLab 依文字描述繪製。', en: 'An unofficial pixel fan roster of the Taiwanese puppet drama 霹靂布袋戲 (1988-1993): 30 characters, each with idle, walk, run, two attacks, 3-4 named moves, guard, dodge, hurt and death in 8 directions, lit with normal maps in a lantern-lit courtyard, with calligraphy move cards and a walk mode that plays like a tiny action RPG. Includes a timeline of 22 battles. Guessed colours and invented moves are marked. Atlases, normal maps and JSON are ready for Phaser or Godot. Sprites made with PixelLab from text descriptions.' },
+    controls: { zh: '點選人物 · 方向鍵/WASD 或點舞台轉向 · 1–9 出招 · G 走動模式（WASD 走、Shift 跑、J K 攻擊、1–4 絕招、L 守、空白閃避）', en: 'Pick a character · arrows/WASD or click the stage to turn · 1-9 play · G walk mode (WASD move, Shift run, J K attack, 1-4 moves, L guard, Space dodge)' },
+  },
+  {
     id: 'tianyubattles',
     url: '/tianyu-battles/',
     thumb: 'thumbs/tianyubattles.jpg?v=1',
