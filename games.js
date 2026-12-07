@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'tianyubattles',
+    url: '/tianyu-battles/',
+    thumb: 'thumbs/tianyubattles.jpg?v=1',
+    color: '#4a2a6e',
+    genres: ['story', 'action'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-07',
+    title:    { zh: '天宇名戰錄', en: 'Thirteen Battles of Tianyu' },
+    tagline:  { zh: '天宇布袋戲十三場名戰，依劇情先後拍成 HD-2D 像素劇情動畫，附字幕對白。', en: 'The thirteen famous battles of 天宇布袋戲 as HD-2D pixel films with subtitles, in story order.' },
+    about:    { zh: '從前傳的武魁峰三尊約戰、后妃之戰，到天鎖爭奪戰、無常道圍殺、麟池扶靈戰、屠龍日、西嶽之戰，直到山川之父破盒戰真佛，共十三場大戰。每一場都是一段有對白字幕的像素動畫：動態打光、景深、霧氣與粒子，招式以書法招式卡呈現。人物、背景與配樂以 PixelLab 製作，人物沿用「天宇點將錄」的造型；對白為本作自擬，不引用詩號。非官方同人作品，人物屬天宇布袋戲（黃文耀）。', en: 'Thirteen short pixel films of the famous battles of the Taiwanese puppet show 天宇布袋戲, from the three lords on 武魁峰 before the series to 山川之父 breaking the 七曜佛盒, told in story order with subtitles, dynamic lighting and calligraphy move cards. Characters, backdrops and music made with PixelLab. An unofficial fan work; the dialogue is written for it.' },
+    controls: { zh: '↑↓ 選戰役 · Enter 播放 · A 十三戰連播 · 任意鍵／點擊加速字幕 · Esc 回目錄', en: '↑↓ pick a battle · Enter play · A play all · any key or tap speeds up subtitles · Esc back to the list' },
+  },
+  {
     id: 'tianyuroster',
     url: '/tianyu-roster/',
     thumb: 'thumbs/tianyuroster.jpg?v=1',
