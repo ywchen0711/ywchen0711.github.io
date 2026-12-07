@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'hongyunduel',
+    url: '/hongyun-duel/',
+    thumb: 'thumbs/hongyunduel.jpg?v=1',
+    color: '#b8282e',
+    genres: ['rpg', 'action'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-06',
+    title:    { zh: '紅雲書劍決', en: 'Scroll Against Sword' },
+    tagline:  { zh: 'HD-2D 像素武俠對決：紅雲驕子兩卷書以書卷對上無名劍客。', en: 'An HD-2D pixel wuxia duel: 兩卷書 and his book scroll against a nameless swordsman.' },
+    about:    { zh: '天宇布袋戲同人 HD-2D 風格回合制對決。夕陽下的懸崖石台，紅雲驕子兩卷書手執書卷，迎戰頭戴斗笠的無名劍客。書捲擊、紅雲一氣、奧義萬道紅雲與守勢；累積蓄勢加打段數，看穿劍客攻式／守式的弱點削去護架，破防後傷害加倍；小心他凝劍之後的劍氣迴旋。法線貼圖動態打光、景深、泛光與書法招式卡。非官方同人作品，人物屬天宇布袋戲。', en: 'A turn-based HD-2D style duel, an unofficial fan work of the Taiwanese puppet show 天宇布袋戲. On a cliff-top plateau at sunset, 兩卷書 faces a swordsman in a conical hat. Scroll strikes, red-cloud qi, the ultimate 萬道紅雲 and a guard; bank boost points for extra hits, find the weakness of each stance to break his guard for double damage, and watch for the sword-qi blow he gathers. Normal-map lighting, depth of field, bloom and calligraphy move cards.' },
+    controls: { zh: '↑↓ 選招 · ←→ 蓄勢 · J／Enter／空白 出招 · 任意鍵 推進對話 · M 靜音 · 手機可直接點選', en: '↑↓ choose a move · ←→ boost · J/Enter/Space use it · any key advances dialogue · M mute · tap on phones' },
+  },
+  {
     id: 'rowdyrun',
     url: '/RowdyRun/',
     thumb: 'thumbs/rowdyrun.jpg?v=1',
