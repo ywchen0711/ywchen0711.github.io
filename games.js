@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'tianyuroster',
+    url: '/tianyu-roster/',
+    thumb: 'thumbs/tianyuroster.jpg?v=1',
+    color: '#8a2a2e',
+    genres: ['art'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-07',
+    title:    { zh: '天宇點將錄・像素譜', en: 'Tianyu Pixel Roster' },
+    tagline:  { zh: '70 位天宇布袋戲人物的 HD-2D 像素精靈與絕招動畫圖鑑，附遊戲用精靈圖表。', en: 'HD-2D pixel sprites and named-move animations for 70 characters of 天宇布袋戲, with game-ready sheets.' },
+    about:    { zh: '天宇布袋戲同人像素圖鑑：兩卷書、造天筆、真佛、山川之父、魔空、三裁公、千少一……從前傳到後期共 70 位人物（含海派浪子與一好漢的新造型版）。每位都有待機、行走、攻擊、2 至 4 招絕招、守勢、受擊、倒下與勝利動畫，在黃昏懸崖舞台上以法線貼圖動態打光，施展絕招時浮現書法招式卡。外觀依官方站存檔、PTT 與布袋戲百科的文字記載繪製，查不到的標為「依名號推想」；虛線框招式為自擬。精靈圖表與法線貼圖可直接用於遊戲。非官方同人作品，人物屬天宇布袋戲（黃文耀）。', en: 'An unofficial pixel fan roster of the Taiwanese puppet show 天宇布袋戲: 70 characters, each with idle, walk, attack, 2-4 named moves, guard, hurt, death and victory, lit with normal maps on a dusk cliff stage, with calligraphy move cards. Looks follow written sources where they exist; designer-invented moves are marked. Sprite sheets and normal maps are ready for games.' },
+    controls: { zh: '點選角色與招式 · ↑↓ 換角色 · 1–9 出招 · F 轉向 · A 自動輪播 · 手機點左上 ☰ 開列表', en: 'Click a character and its moves · ↑↓ change character · 1-9 play a move · F turn · A auto-play · ☰ opens the list on phones' },
+  },
+  {
     id: 'hongyunduel',
     url: '/hongyun-duel/',
     thumb: 'thumbs/hongyunduel.jpg?v=1',
