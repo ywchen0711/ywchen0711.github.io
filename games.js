@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'emberstar',
+    url: '/emberstar/',
+    thumb: 'thumbs/emberstar.jpg?v=1',
+    color: '#8a3a1a',
+    genres: ['rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-08',
+    title:    { zh: '燼星之子', en: 'Children of the Ember Star' },
+    tagline:  { zh: '一家四口的 HD-2D 原創 JRPG：吞下星屑金屬就能暫時獲得力量，爸爸當坦、媽媽補血、哥哥施法、弟弟召喚，一起逃離帝國的鑄塔。', en: 'An original HD-2D family JRPG: swallow a flake of star-metal for a burst of power — Dad tanks, Mom heals, the older brother casts and the younger one summons — as the family flees the empire.' },
+    about:    { zh: '三百年前一顆燃燒的星墜落，碎成八種星屑金屬。天生帶「爐心」的人吞下金屬，在燒完前能得到它的力量，但燒過頭身上會長鏽；帝國把這些「嚐金者」都帶進鑄塔，從此沒人回家。灰風鎮的礦工一家——Jeff（爸爸，物攻坦）、Erin（媽媽，補師）、Josh（哥哥，魔法師）、Jasper（弟弟，召喚）——在小兒子吃下阿嬤的糖、讓鐵皮青蛙跳起來的那晚，祕密曝光了。第一章試玩：開場劇情動畫、可自由走動的灰風鎮與六段居民故事、五場回合制戰鬥與兩場頭目戰。戰鬥中每回合可免費吞一片金屬，四人同時燒金屬能放合體技「晚餐時間」。原創世界觀，人物、場景、怪物、音樂與音效以 PixelLab 製作。', en: 'Three hundred years ago a burning star fell and shattered into eight star-metals. People born with a "furnace heart" can swallow a flake and borrow its power until it burns out — burn too long and rust grows on you — and the empire takes every such taster into its foundry tower. Chapter 1 demo: an opening story film, the walkable mining town of 灰風鎮 with six residents’ stories, and five turn-based battles including two bosses. Swallow one metal a turn for free; when all four family members burn at once, unleash the combo "Dinner Time". An original world; characters, scenes, monsters, music and sound made with PixelLab.' },
+    controls: { zh: '方向鍵/WASD 或點地面走動 · Enter／點擊 對話與確定 · 戰鬥中方向鍵或滑鼠選指令 · Esc 返回／跳過開場', en: 'Arrows/WASD or click to walk · Enter or tap to talk and confirm · arrows or mouse pick battle commands · Esc back / skip the opening' },
+  },
+  {
     id: 'piliroster',
     url: '/pili-roster/',
     thumb: 'thumbs/piliroster.jpg?v=1',
