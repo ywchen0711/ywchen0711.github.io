@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'dubbing',
+    url: '/dubbing/',
+    thumb: 'thumbs/dubbing.jpg?v=1',
+    color: '#c8283a',
+    genres: ['music'],
+    devices: ['keyboard', 'touch'],
+    players: '1-6',
+    added: '2026-12-08',
+    title:    { zh: '配音王', en: 'Dub King' },
+    tagline:  { zh: '幫 YouTube 片段配音：影片消音、字幕跟著念，錄完大家一起看，電腦和朋友打分數，看誰最會演！', en: 'Dub a YouTube clip: the video goes silent, follow the subtitles, then everyone watches the dubs and the computer and friends score them.' },
+    about:    { zh: '貼上任何 YouTube 連結（或用內建的開放授權電影片段），選開始時間和長度（5–30 秒），1–6 位配音員輪流錄音。錄音時影片會消音，畫面下方顯示中文或英文字幕讓你跟著念。全部錄完後依序播放每個人的配音版本，電腦評審會分析聲音飽滿、情緒起伏、節奏，以及有沒有照字幕講對；也可以讓其他玩家給 1–5 顆星，或兩者平均。範例片段使用 Blender 基金會的開放電影《鋼鐵之淚》《辛特爾》《大雄兔》與官方字幕（CC BY）。錄音只存在你的瀏覽器裡，不會上傳。需要麥克風；台詞檢查需要 Chrome 或 Edge。', en: 'Paste any YouTube link (or use the built-in open-movie clips), pick a start time and length (5-30 s), and 1-6 voice actors take turns recording while the video is muted and Chinese or English subtitles scroll underneath. Then each dub plays back and the computer judge scores loudness, expressiveness, pacing and line accuracy; other players can give 1-5 stars, or both are averaged. Sample clips are Blender open movies (Tears of Steel, Sintel, Big Buck Bunny) with their official subtitles (CC BY). Recordings never leave your browser. Needs a microphone; line checking needs Chrome or Edge.' },
+    controls: { zh: '貼上 YouTube 連結或點範例片段 · 選語言和人數 · 按「開始錄音」倒數三秒後對嘴配音 · 播放時評分', en: 'Paste a YouTube link or pick a sample · choose language and players · press record, dub after the 3-second countdown · score each dub' },
+  },
+  {
     id: 'songquiz',
     url: '/songquiz/',
     thumb: 'thumbs/songquiz.jpg?v=1',
