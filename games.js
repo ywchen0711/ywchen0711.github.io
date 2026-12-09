@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'remake',
+    url: '/remake/',
+    thumb: 'thumbs/remake.jpg?v=1',
+    color: '#7a5a1a',
+    genres: ['art'],
+    devices: ['keyboard', 'touch'],
+    players: '2-6',
+    added: '2026-12-09',
+    title:    { zh: '名場面翻拍', en: 'Scene Remake' },
+    tagline:  { zh: '挑一個電影名場面，照著分鏡找朋友當演員，用手機一鏡一鏡拍出來，最後自動剪成有片頭、字幕和演員表的電影！', en: 'Pick a famous movie scene, follow the storyboard, cast your friends, shoot it shot by shot, and get a finished film with titles, subtitles and credits.' },
+    about:    { zh: '七個經典電影名場面：鐵達尼號船頭飛翔、我是你父親、獅子王榮耀石、駭客任務閃子彈、E.T. 手指的光、侏羅紀公園水杯、阿甘的巧克力。每場戲都有 4 個鏡頭的分鏡表：景別（遠景／全景／中景／特寫）、角度（仰角、俯角、背面）、秒數、畫面描述、給演員的指示、要準備的道具，以及台詞（中文或英文）。選好角色和導演後，用手機或電腦的相機逐鏡拍攝：畫面上會疊一層半透明的構圖提示，倒數「Action!」後自動錄好秒數，可以重拍。全部拍完按「剪成電影」，就會加上片頭、電影黑邊、字幕、電影感調色（或黑白老電影）和片尾演員表，一邊首映一邊錄成影片讓你下載。分鏡與畫面描述為原創，每場只引用一句經典台詞；影片只存在你的瀏覽器裡，不會上傳。', en: 'Seven famous scenes, each with a 4-shot storyboard: framing, camera angle, length, what we see, direction for the actors, props, and the line (Chinese or English). Cast the roles and a director, then shoot each shot with the phone or laptop camera with a framing guide on screen, a countdown and automatic timing, and retakes. Cut it into a film with a title card, letterbox, subtitles, a film or black-and-white look and end credits, played as a premiere and saved as a video to download. Storyboards are original; each scene quotes one short line. Footage never leaves your browser.' },
+    controls: { zh: '點選名場面 · 填演員和導演 · 「開拍」倒數後自動錄影 · 重拍／下一鏡 · 「剪成電影」後可下載', en: 'Pick a scene · cast the roles · press shoot for a countdown and auto-recording · retake or next shot · cut the film and download it' },
+  },
+  {
     id: 'dubbing',
     url: '/dubbing/',
     thumb: 'thumbs/dubbing.jpg?v=1',
