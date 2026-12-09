@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'songquiz',
+    url: '/songquiz/',
+    thumb: 'thumbs/songquiz.jpg?v=1',
+    color: '#c8461e',
+    genres: ['music'],
+    devices: ['keyboard', 'touch'],
+    players: '1-4',
+    added: '2026-12-08',
+    title:    { zh: '猜歌王', en: 'Guess the Song' },
+    tagline:  { zh: '輸入歌手或樂團，聽幾秒鐘，從四個歌名裡選出正確答案。最多四個人在同一個螢幕搶答。', en: 'Type a singer or band, hear a few seconds, pick the right title from four. Up to four players race on one screen.' },
+    about:    { zh: '給一個主題（例如五月天、周杰倫、告五人），遊戲會找出他們的歌，隨機播放其中幾秒，讓大家從四個選項裡猜歌名。可以選 5–20 題、每次播 3／5／10 秒、1–4 位玩家。多人時每個人用自己那一排鍵作答：答錯就鎖住、越快答對分數越高，第一個答對的再加分。揭曉時會繼續播放並顯示專輯封面；結束後列出所有歌曲和收聽連結。歌曲試聽片段由 Apple Music 提供。', en: 'Give a theme (a singer or band) and the game finds their songs, plays a few random seconds of each, and everyone picks the title from four choices. 5-20 questions, 3/5/10-second clips, 1-4 players. With several players each uses their own row of keys: a wrong answer locks you out, faster right answers score more, and the first right answer earns a bonus. The reveal keeps playing and shows the album cover; the end screen lists every song with a link. Song previews provided by Apple Music.' },
+    controls: { zh: '一人：點選答案或按 1 2 3 4 · 多人：玩家1 用 1 2 3 4、玩家2 用 Q W E R、玩家3 用 A S D F、玩家4 用 Z X C V · 空白鍵 再聽一次 · Enter 下一題', en: 'Solo: click or press 1 2 3 4 · Group: P1 1 2 3 4, P2 Q W E R, P3 A S D F, P4 Z X C V · Space replays · Enter next question' },
+  },
+  {
     id: 'emberstar',
     url: '/emberstar/',
     thumb: 'thumbs/emberstar.jpg?v=1',
