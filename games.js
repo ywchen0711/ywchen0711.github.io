@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'forkrace',
+    url: '/forkrace/',
+    thumb: 'thumbs/forkrace.jpg?v=1',
+    color: '#c8402a',
+    genres: ['racing'],
+    devices: ['keyboard', 'touch'],
+    players: '1-4',
+    added: '2026-12-12',
+    title:    { zh: '岔路狂飆', en: 'Fork Racers' },
+    tagline:  { zh: '俯視像素賽車：每張地圖一堆岔路、隨時冒出隨機事件！最多 4 人用房號連線，加電腦一共 12 台車同場。', en: 'Top-down pixel racing where every road forks and random events keep happening. Up to 4 friends online with a room code, plus computer drivers to fill 12 cars.' },
+    about:    { zh: '三張地圖：松林峽谷、夜晚的霓虹港灣、熔岩沙丘，每一段路都分成兩三條岔路（柏油路、泥土路、木橋、碼頭），還有只在事件期間開放的秘密捷徑。比賽中每十幾秒就有隨機事件：落石、大樹倒下封路、鹿群／螃蟹／駱駝過馬路、道具雨、濃霧、暴雨路滑、沙塵暴、順風、油罐車翻倒、火山噴發、龍捲風、地震。八種道具：渦輪、油桶、追蹤火箭、泡泡護盾、煙霧彈、磁鐵、彈簧、釘刺，落後的人拿到的道具比較強。四種車：拉力車、沙灘車（越野不減速）、小貨卡（重）、方程式（柏油路最快）。一個人開房間，朋友在首頁輸入 4 個字的房號就能加入，也可以自己跟電腦比。', en: 'Three maps (Pine Canyon, a neon harbour at night, Lava Dunes) where every section splits into two or three routes (tarmac, dirt, bridges, piers), plus secret shortcuts that open only during an event. Every dozen seconds something happens: rockfall, a fallen tree or roadworks closing a route, deer, crabs or camels crossing, item rain, fog, slippery rain, a sandstorm, a tailwind, an oil spill, a lava eruption, a tornado, an earthquake. Eight items: turbo, oil, homing rocket, bubble shield, smoke, magnet, spring and spikes, with stronger items for those at the back. Four cars: rally, buggy (good off-road), truck (heavy) and formula (fastest on tarmac). One player opens a room and friends join with the four-letter code, or race the computer alone.' },
+    controls: { zh: '電腦：方向鍵／WASD 開車 · 空白鍵 用道具 · R 回到路上 · 手機：橫拿，自動加速，左下 ◀ ▶ 轉向，右下 道具／煞車', en: 'Keyboard: arrows / WASD to drive · Space for items · R back on the road · Phone: hold sideways, it accelerates by itself, ◀ ▶ bottom left, item and brake bottom right' },
+  },
+  {
     id: 'remake',
     url: '/remake/',
     thumb: 'thumbs/remake.jpg?v=1',
