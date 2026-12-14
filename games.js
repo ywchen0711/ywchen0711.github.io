@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'relicdepths2',
+    url: '/relic-depths-2/',
+    thumb: 'thumbs/relicdepths2.jpg?v=1',
+    color: '#2a1a30',
+    genres: ['rpg'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-13',
+    title:    { zh: '遺物深淵 II：裂界王冠', en: 'Relic Depths II: The Riven Crown' },
+    tagline:  { zh: '遺物深淵的續作：大十倍的隨機地圖、神殿與地城事件、前後排陣型、職業連攜技、技能符石、巔峰等級與附魔。', en: 'The sequel to Relic Depths: random maps ten times larger, shrines and dungeon events, front and back rows, combo skills, skill runes, paragon levels and enchanting.' },
+    about:    { zh: '深淵之王倒下後，祂的王冠碎裂，把大地撕成「裂界」。一代的十種職業、八十棵技能樹、暗金、套裝、符文之語、傳奇特效、秘境和紙娃娃換裝全部保留，再加上：像暗黑破壞神 II 那樣廣大、會分岔的野外地圖和多房間的地城迷宮；七種神殿祝福、詛咒寶箱、受困的商人、三波魔物的巢穴和陷阱房；前排與後排的陣型；兩個搭檔職業一起出招的 16 種連攜技；改變技能玩法的 12 種技能符石；Lv 99 以後全隊共用的巔峰等級；在鐵匠重骰詞綴的附魔。美術是精緻化的紙片風：人物更大、深色墨線、八種表情，暗金和套裝穿在身上有專屬配色。另有美術圖鑑可以看所有角色、怪物和裝備。', en: 'When the Abyss King fell, his crown shattered and tore the land into the Rift. All of the first game carries over (ten classes, eighty skill trees, uniques, sets, runewords, legendary powers, rifts and the paper-doll outfits), plus: sprawling, branching outdoor maps and multi-room dungeon mazes in the spirit of Diablo II; seven shrine blessings, cursed chests, trapped merchants, three-wave monster nests and trap rooms; front and back rows; sixteen combo skills for pairs of classes; twelve skill runes that change how a skill works; account-wide paragon levels past 99; and enchanting at the smith. The art is a refined paper style: bigger figures, dark ink outlines, eight faces, and uniques and sets with their own colours. An art gallery shows every hero, monster and item.' },
+    controls: { zh: '方向鍵移動，Z / Enter 確定，X / Esc 取消，C 開選單（技能樹、陣型、技能符石、巔峰等級、裝備），M 看地圖。戰鬥可以開「自動」。觸控：左半邊拖曳移動，☰ 開選單。', en: 'Arrow keys to move, Z / Enter to confirm, X / Esc to cancel, C for the menu (skill trees, rows, skill runes, paragon, gear), M for the map. Battles have an Auto button. Touch: drag on the left half to move, ☰ for the menu.' },
+  },
+  {
     id: 'forkrace',
     url: '/forkrace/',
     thumb: 'thumbs/forkrace.jpg?v=1',
