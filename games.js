@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'cityepoch',
+    url: '/city-epoch/',
+    thumb: 'thumbs/cityepoch.jpg?v=1',
+    color: '#2a5a3a',
+    genres: ['strategy'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-15',
+    title:    { zh: '城邦紀元', en: 'City Epoch' },
+    tagline:  { zh: '電腦自己跑的文明模擬：每座城最多十萬人，農業、工業、科技、戰爭一起發展，從部落時代走到資訊時代。', en: 'A civilization sim the computer plays by itself: cities of up to 100,000 people grow through farming, industry, science and war, from tribes to the information age.' },
+    about:    { zh: '隨機生成的大陸上有 6 到 12 座城市。每座城最多 100 個單位，一個單位代表一千人，分成農民、工人、學者和士兵。電腦依每座城的個性（農業、工業、學術、尚武、均衡）每個月重新分配人手：先確保糧食，再決定要多少人做工、研究和當兵。肥沃的平原和河邊收成好，森林和丘陵產物資；學者累積研究就進入下一個時代（部落、青銅、鐵器、古典、中世紀、文藝復興、工業、電氣、資訊），每個時代讓土地養得起更多人。城市會蓋灌溉渠、工坊、學院、兵營、城牆、市集、糧倉，和平的鄰居之間有商路，戰爭時會派軍行軍、攻城、掠奪、併吞，被征服的城也可能起義獨立。旱災、豐收、瘟疫、名將、黃金時代和蠻族入侵會隨機發生。點城市可以看它的 10×10 人口格子，旁邊有列國排行、人口曲線和歷史紀事。', en: 'Six to twelve cities on a random continent. Each holds up to 100 units of a thousand people (farmers, workers, scholars and soldiers), and every month the computer reassigns them by each city’s character (farming, industry, learning, war or balanced): food first, then work, research and the army. Fertile plains and rivers feed more; forests and hills give goods. Research moves a city through nine eras, from tribes to the information age, and every era lets the land feed more people. Cities build canals, workshops, academies, barracks, walls, markets and granaries, trade with neighbours at peace, and in war march armies, besiege, plunder and conquer; conquered cities may rebel. Droughts, harvests, plagues, great generals, golden ages and barbarian raids happen at random. Click a city to see its 10x10 people grid, with rankings, a population chart and a chronicle.' },
+    controls: { zh: '自動進行 · 上方按鈕調速度或暫停（空白鍵）· 點城市看細節 · 🌍 新世界可以換種子和城市數量', en: 'Runs by itself · speed and pause buttons on top (Space) · click a city for details · 🌍 New world with a seed and number of cities' },
+  },
+  {
     id: 'relicdepths2',
     url: '/relic-depths-2/',
     thumb: 'thumbs/relicdepths2.jpg?v=1',
