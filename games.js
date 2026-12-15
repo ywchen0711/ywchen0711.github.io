@@ -2050,6 +2050,21 @@ window.GAMES = [
     controls: { zh: 'WASD 移動 · 滑鼠看 · Shift 跑 · C 蹲 · E 使用／躲 · F 手電筒', en: 'WASD move · mouse look · Shift run · C crouch · E use/hide · F flashlight' }
   },
   {
+    id: 'sango2',
+    url: '/sango2/',
+    thumb: 'thumbs/sango2.jpg?v=1',
+    color: '#c8a040',
+    genres: ['strategy', 'action'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-16',
+    title:    { zh: '三國志 霸王之路2・天下', en: 'Path of the Hegemon II: All Under Heaven' },
+    tagline:  { zh: '從涿郡起兵，在中國大地圖上一城一城打下天下！', en: 'Rise in Zhuo and conquer China city by city!' },
+    about:    { zh: '霸王之路的續作。46 座城池與關隘、18 路諸侯，你率領的軍隊沿著道路攻城、守城、收服降將，領地越大可出戰的部隊越多。諸侯之間也會互相攻伐，敵軍還會來搶你的城。',
+                en: 'The sequel to Path of the Hegemon. 46 cities and passes, 18 warlords: march your army along the roads, take and hold cities, win over defeated officers, and field more troops as your land grows. The warlords fight each other, and they will come for your cities too.' },
+    controls: { zh: '點地圖選城 · 戰鬥同霸王之路', en: 'Click the map to pick a city · battles play like the first game' }
+  },
+  {
     id: 'sango',
     url: '/Sango/',
     thumb: 'thumbs/sango.jpg?v=2',
