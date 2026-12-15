@@ -2052,7 +2052,7 @@ window.GAMES = [
   {
     id: 'sango2',
     url: '/sango2/',
-    thumb: 'thumbs/sango2.jpg?v=1',
+    thumb: 'thumbs/sango2.jpg?v=2',
     color: '#c8a040',
     genres: ['strategy', 'action'],
     devices: ['keyboard', 'touch'],
