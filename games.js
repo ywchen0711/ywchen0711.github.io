@@ -13,7 +13,7 @@ window.GAMES = [
   {
     id: 'cityepoch',
     url: '/city-epoch/',
-    thumb: 'thumbs/cityepoch.jpg?v=1',
+    thumb: 'thumbs/cityepoch.jpg?v=2',
     color: '#2a5a3a',
     genres: ['strategy'],
     devices: ['keyboard', 'touch'],
