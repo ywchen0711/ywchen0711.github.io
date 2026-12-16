@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'puppet-legend',
+    url: '/puppet-legend/',
+    thumb: 'thumbs/puppet-legend.jpg?v=1',
+    color: '#7a2218',
+    genres: ['rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-16',
+    title:    { zh: '偶劍傳說', en: 'Puppet Sword Legend' },
+    tagline:  { zh: '霹靂與天宇布袋戲人物的 HD-2D 經典回合制 RPG：走遍苦境大地圖，選單指令打怪練功，和素還真、秦假仙、葉小釵一起打倒鬼王棺。', en: 'A classic menu-battle RPG in HD-2D with 霹靂 and 天宇 puppet heroes: roam the world map, level up, and defeat 鬼王棺 with 素還真, 秦假仙 and 葉小釵.' },
+    about:    { zh: '苦境各地的戲偶忽然著了魔，偶戲村的偶師公認出這是鬼王棺的「魔偶絲」，派你（主角名字自己取）去找素還真。像經典的勇者系列 RPG 一樣：大地圖上走著走著就遇敵，戰鬥是正面視角的選單指令（攻擊、武學、防禦、道具、逃跑），升級學會新招，在城鎮買裝備、住客棧、到土地廟記錄旅程。一路在碧落洞救出素還真、在渡口鎮遇到秦假仙、在江心收服八爪鱆、在鬼哭林救回葉小釵、在天險關與黑白郎君一戰，最後帶著一頁書的佛心舍利攻入魔域。畫面是 HD-2D：像素人物和房子立在有高低差的 3D 立體地形上，有真實光影、燈籠光、景深模糊與泛光。非官方同人作品：霹靂人物屬霹靂國際多媒體（黃強華・黃文擇），天宇人物屬天宇布袋戲（黃文耀）；像素圖與配樂以 PixelLab 製作，劇情為原創，標「自擬」的招式為本作所創。', en: 'Puppets all over 苦境 have been possessed by 鬼王棺’s demon thread, and the old puppet master sends you (you name the hero) to find 素還真. A classic console-style RPG: random encounters on the world map, front-view menu battles (attack, moves, guard, items, run), levels and new moves, shops, inns and shrines to save at. Free 素還真 in 碧落洞, meet 秦假仙 in the ferry town, drive the giant octopus 八爪鱆 out of the river, rescue 葉小釵 from 腹中首, duel 黑白郎君 at the pass, and storm 魔域 with 一頁書’s relic. HD-2D look: pixel sprites and buildings on raised 3D terrain with real shadows, lantern light, tilt-shift blur and bloom. Unofficial fan work: 霹靂 characters belong to 霹靂國際多媒體 (黃強華・黃文擇), 天宇 characters to 天宇布袋戲 (黃文耀). Pixel art and music made with PixelLab; original story. Traditional Chinese only.' },
+    controls: { zh: '方向鍵/WASD 走（Shift 跑）· Z/Enter 調查、交談、確定 · X/Esc 選單、取消 · 手機用畫面上的方向鍵和 A/B', en: 'Arrows/WASD to walk (Shift runs) · Z/Enter to check, talk and confirm · X/Esc for the menu and to cancel · on phones, the on-screen pad and A/B' },
+  },
+  {
     id: 'cityepoch',
     url: '/city-epoch/',
     thumb: 'thumbs/cityepoch.jpg?v=2',
