@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'sango-abyss',
+    url: '/sango-abyss/',
+    thumb: 'thumbs/sango-abyss.jpg?v=1',
+    color: '#2a2030',
+    genres: ['rpg', 'action'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-12-17',
+    title:    { zh: '霸王之路・魔域', en: 'Road of the Overlord: Abyss' },
+    tagline:  { zh: '霸王之路2 的像素風改成暗黑破壞神式的動作 RPG：十種職業、每職業二十個技能、三十層地城、隨機詞綴寶物。', en: 'Road of the Overlord 2’s pixel art turned into a Diablo-style action RPG: 10 classes with 20 skills each, a 30-floor dungeon and random-affix loot.' },
+    about:    { zh: '從營地出發，一層一層往魔域深處打：荒野、洞窟、古墓、沙漠、冰原、煉獄，每五層一個首領，打倒第三十層的魔王就能挑戰噩夢與地獄難度。十種職業各有三棵技能樹、二十個技能：狂戰士的戰吼、鐵衛的光環、遊俠的元素箭、方士的火冰雷、鬼師的骷髏與詛咒、刺客的機關、獸王的狼群與火山、武僧的拳法與氣功、槍騎的衝鋒與號令、機關師的弩塔與火藥。怪物有藍色的勇猛怪和金色的頭目（狂暴、石膚、火焰強化、傳送…），寶物分普通、魔法、稀有、傳奇，前綴後綴隨機，還有 +技能等級的裝備。營地有商人、鐵匠重鑄、賭坊和倉庫，每層都有傳送點，隨時可以開傳送門回城。人物沿用霸王之路2 的簡單像素圖。', en: 'Leave camp and fight down through the abyss: wilds, caves, tombs, desert, tundra and inferno, with a boss every five floors; beat the demon lord on floor 30 to unlock Nightmare and Hell. Each of the 10 classes has three skill trees and 20 skills — war cries, auras, elemental arrows, fire/ice/lightning, skeletons and curses, traps, wolves and volcanoes, fists and chi, cavalry charges and banners, crossbow towers and gunpowder. Monsters come as blue champions and gold bosses with affixes; loot is normal, magic, rare or legendary with random prefixes and suffixes, including +skill gear. The camp has a merchant, a smith who rerolls affixes, a gambler and a stash; every floor has a waypoint and you can open a town portal any time. Characters use the simple pixel sprites from Road of the Overlord 2. Traditional Chinese only.' },
+    controls: { zh: '左鍵移動、攻擊、撿東西 · 1–8 施放技能（右鍵重放上一個）· Q/E 喝藥 · C 角色 · I 背包 · K 技能 · Tab 地圖 · R 回城 · 滾輪縮放', en: 'Left-click to move, attack and pick up · 1–8 cast skills (right-click repeats the last) · Q/E potions · C character · I inventory · K skills · Tab map · R town portal · wheel to zoom' },
+  },
+  {
     id: 'puppet-legend',
     url: '/puppet-legend/',
     thumb: 'thumbs/puppet-legend.jpg?v=1',
