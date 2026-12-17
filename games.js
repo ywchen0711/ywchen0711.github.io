@@ -2074,8 +2074,8 @@ window.GAMES = [
     added: '2026-12-16',
     title:    { zh: '三國志 霸王之路2・天下', en: 'Path of the Hegemon II: All Under Heaven' },
     tagline:  { zh: '從涿郡起兵，在中國大地圖上一城一城打下天下！', en: 'Rise in Zhuo and conquer China city by city!' },
-    about:    { zh: '霸王之路的續作。46 座城池與關隘、18 路諸侯，你率領的軍隊沿著道路攻城、守城、收服降將，領地越大可出戰的部隊越多。諸侯之間也會互相攻伐，敵軍還會來搶你的城。',
-                en: 'The sequel to Path of the Hegemon. 46 cities and passes, 18 warlords: march your army along the roads, take and hold cities, win over defeated officers, and field more troops as your land grows. The warlords fight each other, and they will come for your cities too.' },
+    about:    { zh: '霸王之路的續作。46 座城池與關隘、18 路諸侯，你率領的軍隊沿著道路攻城、守城、收服降將，領地越大可出戰的部隊越多。諸侯之間也會互相攻伐，敵軍還會來搶你的城。營地裡的軍師會實際推演戰鬥，告訴你怎麼排兵布陣、招募哪位武將。',
+                en: 'The sequel to Path of the Hegemon. 46 cities and passes, 18 warlords: march your army along the roads, take and hold cities, win over defeated officers, and field more troops as your land grows. The warlords fight each other, and they will come for your cities too. Your camp strategist simulates the battles to tell you how to deploy and whom to recruit.' },
     controls: { zh: '點地圖選城 · 戰鬥同霸王之路', en: 'Click the map to pick a city · battles play like the first game' }
   },
   {
