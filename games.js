@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'midnight-popup',
+    url: '/midnight-popup/',
+    thumb: 'thumbs/midnight-popup.jpg?v=1',
+    color: '#3a0a12',
+    genres: ['horror', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-20',
+    title:    { zh: '午夜立體書', en: 'Midnight Pop-Up Book' },
+    tagline:  { zh: '給 11 歲小孩的恐怖立體書：殭屍與吸血鬼的故事，拉開書頁旁的紙片，最可怕的東西會從書裡彈出來。中英雙語。', en: 'Horror pop-up storybooks for 11-year-olds: zombie and vampire stories, and when you pull the paper tab, the scariest thing springs out of the book. Chinese and English.' },
+    about:    { zh: '書架上有兩本書：《殭屍之書》和《吸血鬼之書》，各三篇原創恐怖故事，每篇大約 15 分鐘讀完。霧谷鎮一年一夜不能停的鐘聲、會讓人哼歌的灰色黴菌、阿嬤不准你回答的玉米田呼喚；沒有倒影的轉學生、雪夜山莊門外不能說「請進」的敲門聲、五樓那位從來不會變老的時鐘婆婆。翻頁時，紙做的場景會從書裡立起來；最可怕的地方，書頁旁會伸出一張紙拉片，一拉，怪物就彈出來。故事真的很可怕：有人會死，有驚嚇，結局不一定好，但不血腥。所有插圖都是程式畫的剪紙，聲音也是即時合成的。可以開朗讀、調字的大小，會記得讀到哪一頁。', en: 'Two books on the shelf, The Book of the Dead and The Book of Blood, with three original horror stories each, about 15 minutes apiece: a bell in Fog Valley that must ring all night, a grey mould that makes people hum, a cornfield that calls your name; a new kid with no reflection, knocks on a snowed-in lodge door where you must never say "come in", and the clock lady upstairs who never grows old. When a page turns, the paper scene folds up out of the book; on the scariest pages a paper tab sticks out, and when you pull it the monster springs up. The stories are really scary: people die, there are jump scares and dark endings, but no gore. All the pictures are paper cut-outs drawn in code, and the sound is made live. Read-aloud, text size, and it remembers your page.' },
+    controls: { zh: '▶/◀、方向鍵或空白鍵翻頁，也可以滑動書頁 · 拉出或點一下紙拉片 · 手機直拿也可以讀', en: '▶/◀, arrow keys or Space to turn pages, or swipe · drag out or tap the paper tab · works on an upright phone too' },
+  },
+  {
     id: 'sango-abyss',
     url: '/sango-abyss/',
     thumb: 'thumbs/sango-abyss.jpg?v=1',
