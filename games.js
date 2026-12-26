@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'wolong',
+    url: '/wolong/',
+    thumb: 'thumbs/wolong.jpg?v=1',
+    color: '#4a5a3a',
+    genres: ['rpg', 'story', 'strategy'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-12-25',
+    title:    { zh: '臥龍行 ― 星落荊襄', en: 'Path of the Sleeping Dragon' },
+    tagline:  { zh: '原創 HD-2D 三國 RPG：扮演諸葛亮從隆中出山，兵力就是血量，用火計、落石、伏兵和陣形以少勝多。', en: 'An original HD-2D Three Kingdoms RPG: play Zhuge Liang leaving his hermitage — troops are your HP, and fire, rockfalls, ambushes and formations win against the odds.' },
+    about:    { zh: '建安十二年，劉備三顧茅廬，隱居隆中的孔明終於出山。第一章「臥龍出山」：隆中對、教學戰打山賊、新野與趙雲會合、博望坡火攻夏侯惇、火燒新野、長坂坡操控趙雲單騎救主、張飛橋頭一聲大喝，最後到江夏。戰鬥是回合制：每位武將的兵力就是血量，兵越少畫面上的小兵也越少；可逐一下令、總攻或交給副官自動指揮。孔明隨等級學會火計、落石、烈火、伏兵、大療、水攻，陣形有魚鱗、鶴翼、鋒矢、長蛇與 12 級的八陣圖。畫面用 three.js 做成 HD-2D：程式繪製的像素人物站在有高低差的立體地形上，有景深、光暈、即時陰影、燈籠火光和花瓣落葉；配樂是五聲音階即時合成。人物與事件取自三國歷史與《三國演義》，美術、地圖、音樂與台詞皆為原創。', en: 'In 207 AD Liu Bei visits the hermit Zhuge Liang a third time, and the Sleeping Dragon finally leaves Longzhong. Chapter 1: the Longzhong plan, a bandit tutorial, meeting Zhao Yun in Xinye, the fire at Bowang slope, burning Xinye, Zhao Yun’s lone ride at Changban, Zhang Fei’s roar on the bridge, and the escape to Jiangxia. Turn-based battles where troops are HP (fewer troops, fewer soldiers on screen); command each general, order an all-out attack, or let an aide fight automatically. Zhuge learns fire, rockfall, blaze, ambush, mass heal and flood as he levels; formations include Fish Scale, Crane Wing, Arrowhead, Long Snake and his Eight Trigrams at level 12. HD-2D in three.js: code-drawn pixel sprites on raised 3D terrain with depth of field, bloom, real shadows, lantern light and falling petals; music synthesized live on a pentatonic scale. Characters and events come from Three Kingdoms history and the classic novel; art, maps, music and dialogue are original. Traditional Chinese only.' },
+    controls: { zh: '方向鍵/WASD 移動（Shift 跑）· Z/Enter 確定、交談、調查 · X/Esc 選單、取消', en: 'Arrows/WASD to move (Shift runs) · Z/Enter to confirm, talk and check · X/Esc for the menu and to cancel' },
+  },
+  {
     id: 'midnight-popup',
     url: '/midnight-popup/',
     thumb: 'thumbs/midnight-popup.jpg?v=1',
