@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'sango-conquest',
+    url: '/sango-conquest/',
+    thumb: 'thumbs/sango-conquest.jpg?v=1',
+    color: '#5a4a2a',
+    genres: ['rpg', 'action', 'strategy'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-12-26',
+    title:    { zh: '霸王之路・天下爭霸', en: 'Road of the Overlord: Conquest' },
+    tagline:  { zh: '魔域的三國爭霸版：十二位名將各領一個陣營，從自己的城池出發，一城一城攻打相鄰的敵城，統一天下。', en: 'A Three Kingdoms conquest spin-off of Abyss: twelve famous generals each lead a faction, fighting city by neighbouring city from their capital to unify the realm.' },
+    about:    { zh: '從霸王之路・魔域分出來的三國版本。選職業就是選陣營與名將：呂布（董卓軍・長安）、許褚（曹操軍・許昌）、黃忠（劉表軍・襄陽）、張寶（黃巾軍・臨淄）、張魯（漢中）、張任（劉璋軍・成都）、孟獲（建寧）、趙雲（公孫瓚軍・北平）、馬超（馬騰軍・武威）、麴義（袁紹軍・鄴）、周瑜（孫策軍・吳）、劉備（小沛）。全國三十座城以道路相連，每座城都是一張有高低差的立體地圖，城門通往相鄰的城；只能從自己的城出兵攻打相鄰的敵城，打倒城中的守將就攻下。你攻城的同時，其他陣營也會互相攻伐、吞併。按 G 開天下地圖，點自己的城直接前往。戰鬥、技能樹、暗金寶物、符石與自動練功都和魔域一樣。', en: 'A Three Kingdoms version of Road of the Overlord: Abyss. Picking a class picks a faction and its general — Lü Bu, Xu Chu, Huang Zhong, Zhang Bao, Zhang Lu, Zhang Ren, Meng Huo, Zhao Yun, Ma Chao, Qu Yi, Zhou Yu or Liu Bei — each starting from their own capital. Thirty cities are joined by roads; each city is a raised 3D map whose gates lead to its neighbours. March only from your own cities into adjacent enemy cities and defeat the garrison general to take them, while the other factions fight and swallow each other. Press G for the realm map and click your cities to travel. Combat, skill trees, uniques, runes and auto-grind are the same as in Abyss. Traditional Chinese only.' },
+    controls: { zh: '左鍵移動、攻擊、撿東西 · 1–8 施放技能 · Q/E 喝藥 · G 天下地圖 · C 角色 · I 背包 · K 技能 · Tab 小地圖 · R 回城 · A 自動練功', en: 'Left-click to move, attack and pick up · 1–8 skills · Q/E potions · G realm map · C character · I inventory · K skills · Tab minimap · R town portal · A auto-grind' },
+  },
+  {
     id: 'wolong',
     url: '/wolong/',
     thumb: 'thumbs/wolong.jpg?v=1',
