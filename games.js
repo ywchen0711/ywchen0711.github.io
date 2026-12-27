@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'stepdraw',
+    url: '/stepdraw/',
+    thumb: 'thumbs/stepdraw.jpg?v=1',
+    color: '#e4572e',
+    genres: ['learning'],
+    devices: ['touch', 'keyboard'],
+    players: '1',
+    added: '2026-12-26',
+    title:    { zh: '一步一步畫', en: 'Step-by-Step Draw' },
+    tagline:  { zh: '跟著輪廓、著色、細節三步驟學畫畫；畫在紙上拍照或在 iPad 上畫，作品會放進畫廊並動起來。', en: 'Learn to draw in three steps — outline, colour, details. Draw on paper and snap a photo, or draw on an iPad, and your picture comes to life in your gallery.' },
+    about:    { zh: '動物、自然景觀、名人、交通工具四大類，共 16 張原創簡筆畫：小貓、金魚、小鳥、兔子、大象、向日葵、蘋果樹、火山、彩虹、愛因斯坦、孔子、貝多芬、林肯、火箭、帆船、小汽車。第一步「輪廓」用紅線一筆一筆示範（鉛筆跟著畫），第二步「著色」刷子把顏色刷上去，第三步「細節」加上眼睛、花紋。畫在紙上的話，拍照後會自動對齊、去掉紙的背景並校正顏色；也可以直接在 iPad 上畫（Apple Pencil 壓力感應、防手掌誤觸、淡淡的描圖線、油漆桶）。完成的作品放進畫廊，而且會照你畫的樣子動起來：貓走路搖尾巴、魚在海底游、鳥拍翅膀、兔子跳、花草隨風搖、火山噴發、名人眨眼說出名言、火箭升空、帆船航行、車輪轉動，還能錄成影片下載。作品只存在你的瀏覽器裡。', en: 'Sixteen original drawings in four groups — animals, nature, famous people and vehicles. Step 1 draws the outline stroke by stroke with a moving pencil, step 2 brushes in the colours, step 3 adds the details. Draw on paper and take a photo (it is auto-aligned, the paper background removed and the colours corrected), or draw right on an iPad with Apple Pencil pressure, palm rejection, a faint tracing guide and a paint bucket. Finished works go into your gallery and move the way you drew them: the cat walks and wags its tail, the fish swims, the bird flaps, the volcano erupts, famous people blink and speak a famous line, the rocket launches and the car wheels spin — and you can record a video. Works stay in your browser. Traditional Chinese only.' },
+    controls: { zh: '點「下一步」看下一個步驟 · 畫在紙上→拍照；或切到「在 iPad 上畫」直接畫 · 畫廊裡點作品看動畫、錄影片', en: 'Tap Next for each step · draw on paper then take a photo, or switch to iPad mode and draw on screen · tap a work in the gallery to watch it move and record a video' },
+  },
+  {
     id: 'sango-conquest',
     url: '/sango-conquest/',
     thumb: 'thumbs/sango-conquest.jpg?v=1',
