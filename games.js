@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'silversea',
+    url: '/silversea/',
+    thumb: 'thumbs/silversea.jpg?v=1',
+    color: '#3a5578',
+    genres: ['strategy', 'rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-27',
+    title:    { zh: '銀海戰記', en: 'Silver Sea Chronicle' },
+    tagline:  { zh: '鋼魂戰線外傳：戰後六年，南北混編的機甲小隊「白鷗」捲入一場以和平為名的陰謀。八章劇情 RPG，有選擇、羈絆和多重結局。', en: 'An Iron Front story RPG: six years after the war, Gulls, a squad of mixed northern and southern pilots, is drawn into a conspiracy carried out in the name of peace. Eight chapters with choices, bonds and several endings.' },
+    about:    { zh: '2103 年，艾瑞斯聯邦。統一日的遊行遇襲，白鷗的隊長擋在校車前面戰死；電視說是北方的霜旗做的，但倒下的敵機駕駛艙是空的。凱、瑟菲和他們的隊友一路從北方的雪山追到議會、追到南方外海的銀海平台，面對的是一部叫《守護法》的法律，和一個叫「牧者」的無人防衛網。故事有政治、愛情、正義與犧牲。對話時會出現人物頭像；劇情中的選擇會改變之後的對話和結局。基地的「隊員」分頁可以和夥伴談心、提升羈絆。戰鬥沿用《鋼魂戰線》的機甲、地圖和戰鬥系統。（遊戲文字只有中文）', en: 'The Ares Federation, 2103. The Unity Day parade is attacked and the Gulls’ captain dies shielding a school bus; the news blames the northern Frost Banner, but the fallen enemy machine has an empty cockpit. Kai, Sera and their squad follow the trail from the northern snows to the Assembly and out to the Silver Sea platform, up against a law called the Guardian Act and an unmanned defence net called the Shepherd. A story of politics, love, justice and sacrifice, told with character portraits; choices change later scenes and the ending, and the base’s squad tab holds talks that deepen bonds. Battles use Iron Front’s wanzers, maps and combat. (Story text is in Chinese only.)' },
+    controls: { zh: '點畫面繼續對話，點選項做選擇。戰鬥：點自己的機體，點藍色格子移動，再選武器、點紅色的敵人開火；拖曳旋轉視角、滾輪縮放。「🤖 自動戰鬥」讓電腦替你指揮。', en: 'Tap to go on through the story; tap an option to choose. In battle: tap your unit, tap a blue square to move, pick a weapon and tap a red enemy; drag to turn the view, the wheel to zoom. “🤖 Auto battle” lets the computer command your squad.' },
+  },
+  {
     id: 'worldtrace',
     url: '/worldtrace/',
     thumb: 'thumbs/worldtrace.jpg?v=1',
