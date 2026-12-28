@@ -50,7 +50,7 @@ window.GAMES = [
     title:    { zh: '世界尋蹤', en: 'WorldTrace' },
     tagline:  { zh: '看著世界某個角落的實景，在地圖上點出你猜的位置；猜得夠近，就在你的榮譽地圖插上一枚榮譽點。', en: 'Look at a real scene from somewhere on Earth and pin your guess on the world map — get close enough and an honor medal goes on your own map.' },
     about:    { zh: '每局五個地點。「環遊世界」從七大洲 150 多個城市與景點附近隨機出題，從台灣巷口到安地斯山城都有可能；「我家附近」用瀏覽器的位置，在你附近十公里內出題。景色預設是 Wikimedia Commons 上有拍攝座標的實景照片，每題附上同一地點附近的好幾張，讓你四處看看；在設定裡貼上自己的 Google Maps API 金鑰，就能改用可以 360° 轉頭、沿街走的 Google 街景。在地圖上點出位置後，會顯示你和答案的距離與分數；在榮譽範圍內（寬鬆／普通／嚴格）就獲得一枚榮譽點，插在你的「榮譽地圖」上，點開可以看到當時的照片。榮譽點與設定只存在你的瀏覽器裡。', en: 'Five places per game. World Tour picks spots near 150+ cities and landmarks on every continent; Near Home uses your browser location to pick places within 10 km of you. Scenes are geotagged real photos from Wikimedia Commons (several nearby shots per place), or Google Street View with full 360° look-around if you paste your own Google Maps API key in Settings. Pin your guess to see the distance and score; land inside the honor range (easy / normal / strict) and a medal is placed on your personal Honor Map, with the photo saved. Medals and settings stay in your browser. Traditional Chinese only.' },
-    controls: { zh: '點縮圖或按 ←/→ 看附近的其他照片 · 點照片放大 · 在右下角地圖點出位置，按「就是這裡！」', en: 'Tap thumbnails or press ←/→ for nearby photos · tap the photo to zoom · tap the map at the bottom right, then press the guess button' },
+    controls: { zh: '照片：兩指放大、拖曳、雙擊放大／復原、左右滑動或 ←/→ 換一張 · 地圖：兩指縮放，⟲ 回到整張地圖，「⤢ 放大」按鈕放大地圖 · 點出位置後按「就是這裡！」', en: 'Photo: pinch to zoom, drag, double-tap to zoom in/out, swipe or ←/→ for the next one · Map: pinch to zoom, ⟲ for the whole map, the ⤢ button enlarges it · tap your guess, then press the guess button' }
   },
   {
     id: 'stepdraw',
