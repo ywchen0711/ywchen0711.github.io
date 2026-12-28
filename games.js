@@ -1427,7 +1427,7 @@ window.GAMES = [
   {
     id: 'ironfront',
     url: '/ironfront/',
-    thumb: 'thumbs/ironfront.jpg?v=2',
+    thumb: 'thumbs/ironfront.jpg?v=3',
     color: '#2a5aa8',
     genres: ['strategy', 'story'],
     devices: ['keyboard', 'touch'],
