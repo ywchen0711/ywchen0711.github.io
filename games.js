@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'silversea-rpg',
+    url: '/silversea-rpg/',
+    thumb: 'thumbs/silversea-rpg.jpg?v=1',
+    color: '#2c3a5a',
+    genres: ['rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-27',
+    title:    { zh: '銀海戰記 RPG', en: 'Silver Sea Chronicle RPG' },
+    tagline:  { zh: '《銀海戰記》的 ATB 機甲 RPG 版：駕駛機甲走遍地圖、隨機遇敵，四台機甲並肩的側面即時回合戰鬥。', en: 'The ATB mech RPG take on Silver Sea Chronicle: walk the maps in your mech, meet enemies on the way, and fight side-view active-time battles with a party of four.' },
+    about:    { zh: '同樣的八章故事、人物與表情頭像，換成經典日式 RPG 的玩法。出發後隊長機甲在任務地圖上行走，路上會遇敵、撿補給箱，走到★就是關鍵戰。戰鬥是側面視角的 ATB：時間槽滿了就下指令（攻擊、武器、專屬技、道具、防禦、撤退），士氣和夥伴羈絆會帶來連攜攻擊與掩護。打贏得到經驗、資金與戰利品，回營地改裝機體、買道具、和隊員談心。戰棋版請玩《銀海戰記》。（遊戲文字只有中文）', en: 'The same eight-chapter story, cast and expressive portraits, played as a classic Japanese-style RPG. Your lead mech walks each mission map, meeting enemies and finding supply crates on the way to the key battle at the ★. Battles are side-view ATB: when a gauge fills, choose Attack, Weapon, Signature skill, Item, Defend or Flee; morale and bonds bring combo attacks and cover. Wins give EXP, money and salvage; back at camp, refit your machines, buy supplies and talk with the squad. For the tactics version, play Silver Sea Chronicle. (Story text is in Chinese only.)' },
+    controls: { zh: '地圖：點地面移動，或用方向鍵／WASD；拖曳旋轉視角。戰鬥：時間槽滿時從左下的指令選單選擇，再點目標名字或畫面上的敵人。「🤖 自動戰鬥」讓電腦替你下指令。', en: 'Field: tap the ground or use the arrow keys / WASD; drag to turn the view. Battle: when a gauge fills, pick from the command window at the bottom left, then tap a target’s name or the enemy on screen. “🤖 Auto battle” lets the computer give the orders.' },
+  },
+  {
     id: 'silversea',
     url: '/silversea/',
     thumb: 'thumbs/silversea.jpg?v=1',
