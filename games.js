@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'dawn-oath',
+    url: '/dawn-oath/',
+    thumb: 'thumbs/dawn-oath.jpg?v=1',
+    color: '#2e3448',
+    genres: ['strategy', 'rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-29',
+    title:    { zh: '晨曦誓約', en: 'Oath of Dawn' },
+    tagline:  { zh: '原創西洋奇幻戰棋：亡國王女帶著「晨曦誓約」逃出陷落的王都，集結人類、羽族、獸族、龍裔與森精對抗帝國。（第一章試玩）', en: 'An original fantasy tactics game: a fallen kingdom’s princess flees the burning capital with the Oath of Dawn and gathers humans, wingfolk, beastkin, dragonkin and elves against the Empire. (Chapter 1 demo)' },
+    about:    { zh: '艾爾瓦王都在一夜之間被黑曜帝國攻陷，王女緹雅在老騎士葛雷翰與見習祭司米蕾的護送下，要從東門突圍。在格子地圖上移動角色，攻擊、治療、拜訪民家；與敵人接戰時，雙方加上各自身旁的同伴進入自動交戰，招式、特性與地形決定勝負。第 2 回合騎著愛馬的羅文會趕來，讓緹雅去和帝國雇來的傭兵班克斯談談，也許能把他拉到我方。第一章試玩，後續章節製作中；標題頁有角色畫廊，可以看到全部十七位角色、五個種族與故事設定。（遊戲文字只有中文）', en: 'The Elvarre capital falls to the Obsidian Empire in a single night, and Princess Tia, escorted by the old knight Graham and the young cleric Mire, must break out through the east gate. Move your units on a grid, attack, heal and visit houses; each clash becomes an auto-battle between both sides plus their adjacent allies, decided by moves, traits and terrain. Rowan rides in on turn 2, and Tia may be able to talk the imperial mercenary Banks over to your side. Chapter 1 demo, more to come; the title screen links to a gallery of all seventeen characters, five races and the story. (Text is in Chinese only.)' },
+    controls: { zh: '點角色顯示範圍，點藍色格子移動，再從選單選「攻擊」等行動並點目標；點敵人看它的攻擊範圍。右鍵或「返回」取消。「結束回合」換敵方行動。', en: 'Tap a unit to show its range, tap a blue square to move, then pick an action such as Attack and tap the target; tap an enemy to see its threat range. Right-click or Back cancels. End Turn hands over to the enemy.' },
+  },
+  {
     id: 'qunxiong',
     url: '/qunxiong/',
     thumb: 'thumbs/qunxiong.jpg?v=1',
