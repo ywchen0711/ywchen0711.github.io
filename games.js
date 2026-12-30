@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'sango-conquest-3d',
+    url: '/sango-conquest-3d/',
+    thumb: 'thumbs/sango-conquest-3d.jpg?v=1',
+    color: '#4a5a34',
+    genres: ['rpg', 'action', 'strategy'],
+    devices: ['keyboard'],
+    players: '1',
+    added: '2026-12-29',
+    title:    { zh: '霸王之路・天下爭霸 積木版', en: 'Road of the Overlord: Conquest (Brick Edition)' },
+    tagline:  { zh: '天下爭霸的全 3D 積木版：城池、地形、武將、怪物、名將對決、群雄戰記，全部變成積木。', en: 'The all-3D brick-toy edition of Conquest: cities, terrain, generals, monsters, General Duels and the grid-tactics campaign are all built from bricks.' },
+    about:    { zh: '玩法和天下爭霸相同：選一位名將領一個陣營，一城一城攻下相鄰的敵城，統一天下。畫面全部改成 3D 積木：城牆、箭樓、投石車、寶塔、樹林都是積木，武將是積木小人，被擋在城牆後面時會顯示輪廓。名將對決用 3D 積木戰場，武將有各自的兵器揮擊、受擊與倒下動作；群雄戰記是積木棋盤，可以拖曳、旋轉、縮放視角。右上角可以切回 2D 像素畫面。存檔與原版分開。', en: 'Same game as Conquest: pick a general, lead a faction and take neighbouring cities one by one. Everything is now 3D bricks: walls, towers, catapults, pagodas and trees are bricks, generals are brick figures with an outline when hidden behind walls. General Duels fight on a 3D brick field with weapon swings, hit reactions and falls; the tactics campaign is a brick board you can pan, rotate and zoom. Switch back to 2D pixels from the top-right button. Saves are separate from the original.' },
+    controls: { zh: '左鍵移動、攻擊、撿東西 · 1–8 施放技能 · Q/E 喝藥 · G 天下地圖 · F 武將與陣型 · 右上角切換 3D/2D · 群雄戰記：左鍵拖曳平移、右鍵拖曳旋轉、滾輪縮放', en: 'Left-click to move, attack and pick up · 1–8 skills · Q/E potions · G realm map · F officers · top-right button toggles 3D/2D · Tactics: left-drag pans, right-drag rotates, wheel zooms' },
+  },
+  {
     id: 'dawn-oath',
     url: '/dawn-oath/',
     thumb: 'thumbs/dawn-oath.jpg?v=1',
