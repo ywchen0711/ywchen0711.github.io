@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'qunxiong',
+    url: '/qunxiong/',
+    thumb: 'thumbs/qunxiong.jpg?v=1',
+    color: '#4a5a3a',
+    genres: ['strategy', 'rpg', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2026-12-29',
+    title:    { zh: '群雄戰記・桃園篇', en: 'Chronicle of Heroes: Peach Garden' },
+    tagline:  { zh: '原創三國像素戰棋：帶領劉備、關羽、張飛從涿郡起兵，在格子地圖上排兵布陣，接戰時進入自動交戰。', en: 'An original Three Kingdoms pixel tactics game: lead Liu Bei, Guan Yu and Zhang Fei from Zhuo, move your officers on a grid map, and watch each clash play out as an auto-battle.' },
+    about:    { zh: '劉備篇五章：涿郡起兵、北海解圍、廣宗決戰、虎牢關、徐州之戰。點武將看移動範圍，移動後攻擊、治療、對話或拜訪村莊。和敵人接戰時，攻防雙方加上各自身旁相鄰的同伴（最多兩人）進入限時自動交戰，招式、特性與地形決定勝負，打完的兵力留在地圖上，所以站位與包圍很重要。森林山丘難走、河川要找橋或淺灘、城門營寨有防禦還會回復。武將會升級成長；用關羽說服周倉、到村子找簡雍與糜竺，夥伴越來越多。勝利條件有擊破主將、佔領城池、守城十回合；經典模式陣亡就不會回來，休閒模式只是撤退。另附「名將對決」：從兩百位名將中挑五位與電腦五戰三勝。美術與交戰系統取自《霸王之路》。（遊戲文字只有中文）', en: 'Five chapters of Liu Bei’s rise: Zhuo, the relief of Beihai, Guangzong, Hulao Pass and Xu Province. Tap an officer to see where they can move, then attack, heal, talk or visit a village. When you engage, the attacker and defender plus up to two adjacent allies on each side fight a timed auto-battle where moves, traits and terrain decide it; surviving troops stay on the map, so positioning and surrounding matter. Forests and hills are slow, rivers need a bridge or ford, and gates and camps defend and heal. Officers level up, and you can win over Zhou Cang or find allies in villages. Goals include defeating the commander, seizing a city and holding out for ten turns; classic mode has permanent loss, casual mode only retreats. Also includes the Famous Generals Duel: pick five of two hundred and fight the computer best of five. Art and combat from Road of the Overlord. (Text is in Chinese only.)' },
+    controls: { zh: '點武將顯示範圍，點藍色格子移動，再從選單選「攻擊」等行動並點目標；點敵人看它的攻擊範圍。右鍵或「返回」取消。「結束回合」換敵方行動；「戰鬥動畫」可關掉直接出結果。', en: 'Tap an officer to show their range, tap a blue square to move, then pick an action such as Attack and tap the target; tap an enemy to see its threat range. Right-click or Back cancels. End Turn hands over to the enemy; switch off battle animations to resolve clashes instantly.' },
+  },
+  {
     id: 'silversea-rpg',
     url: '/silversea-rpg/',
     thumb: 'thumbs/silversea-rpg.jpg?v=1',
