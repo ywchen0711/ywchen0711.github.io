@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'shuihu-3d',
+    url: '/shuihu-3d/',
+    thumb: 'thumbs/shuihu-3d.jpg?v=1',
+    color: '#5a4a34',
+    genres: ['rpg', 'story', 'strategy'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2027-01-01',
+    title:    { zh: '水滸英雄傳 積木版', en: 'Heroes of the Marsh (Brick Edition)' },
+    tagline:  { zh: '從洪太尉誤走妖魔到征方臘，一百二十回水滸全本改編的積木 RPG：800 位人物、紙娃娃、武將自動對戰、十種結局。', en: 'A brick-toy RPG of the full 120-chapter Water Margin: 800 characters, paper-doll gear, auto-battling heroes and ten endings.' },
+    about:    { zh: '跟著原著一回一回走：林沖風雪山神廟、武松打虎、宋江潯陽樓題反詩、三打祝家莊、石碣排座次、招安與征遼、田虎、王慶、方臘。劇情大量引用原著對白，另有野史與原創人物穿插。你的抉擇會改變義、忠、民心與殺戮，決定誰能活到最後，走向五種好結局或五種壞結局。營寨裡的江湖地圖隨時可以去巡山、剿寨、抓懸賞、打擂台練功。', en: 'Walk the novel chapter by chapter, from Lin Chong in the snow to the campaign against Fang La, with much of the original dialogue and some original side characters. Your choices shape loyalty, righteousness and the people’s trust, decide who survives, and lead to one of five good or five bad endings. The world map lets you train, hunt bounties and fight in the arena at any time.' },
+    controls: { zh: '滑鼠或觸控：點擊繼續對話、選擇選項；營寨裡調整出戰、裝備與江湖練功。戰鬥中武將自動作戰。', en: 'Mouse or touch: click to advance dialogue and pick choices; manage your team, gear and training at camp. Battles play out automatically.' },
+  },
+  {
     id: 'sango-conquest-3d',
     url: '/sango-conquest-3d/',
     thumb: 'thumbs/sango-conquest-3d.jpg?v=1',
