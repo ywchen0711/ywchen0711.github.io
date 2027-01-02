@@ -11,6 +11,20 @@
  */
 window.GAMES = [
   {
+    id: 'seven-lamps',
+    url: '/seven-lamps/',
+    thumb: 'thumbs/seven-lamps.jpg?v=1',
+    color: '#3a3a4a',
+    genres: ['rpg', 'action', 'story'],
+    devices: ['keyboard', 'touch'],
+    players: '1',
+    added: '2027-01-01',
+    title:    { zh: '七燈勇者 積木版', en: 'Seven Lamps (Brick Edition)' },
+    tagline:  { zh: '原創奇幻 RPG：走大地圖、逛城鎮、探地城，帶著燈芯點亮七盞聖燈；戰鬥在積木戰場上即時進行。', en: 'An original fantasy RPG: roam the overworld, visit towns, delve dungeons and relight seven sacred lamps. Battles play out in real time on a brick battlefield.' },
+    about:    { zh: '七盞聖燈熄滅，黑霧吞沒燈環大陸。你是晨鐘村燈守的孩子，一路結識騎士、醫者、術士、盜賊、武鬥家與吟遊詩人，走過九個區域、八座地城。戰鬥中夥伴自動普攻，你負責放招、集火、用道具，也能隨時暫停下令；每人可設定手動／自動／省魔方針。', en: 'The seven lamps have gone dark and a mist swallows the land. As the child of the lamp-keepers you recruit a knight, healer, mage, thief, monk and bard across nine regions and eight dungeons. In battle your party attacks on its own while you cast skills, pick focus targets and use items, pausing any time; each member can be set to manual, auto or MP-saving.' },
+    controls: { zh: '方向鍵／WASD 走路（或點地面），Enter 調查，Esc 選單。戰鬥：點招式或按 1–4／Q–R／A–F／Z–V 放招，點敵人集火，空白鍵暫停，I 道具。觸控有方向鍵。', en: 'Arrows/WASD to walk (or click the ground), Enter to interact, Esc for the menu. Battle: click skills or press 1–4 / Q–R / A–F / Z–V, click an enemy to focus it, Space to pause, I for items. Touch d-pad on phones.' },
+  },
+  {
     id: 'shuihu-3d',
     url: '/shuihu-3d/',
     thumb: 'thumbs/shuihu-3d.jpg?v=1',
