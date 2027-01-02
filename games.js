@@ -19,9 +19,9 @@ window.GAMES = [
     devices: ['keyboard', 'touch'],
     players: '1',
     added: '2027-01-01',
-    title:    { zh: '七燈勇者 積木版', en: 'Seven Lamps (Brick Edition)' },
-    tagline:  { zh: '原創奇幻 RPG：走大地圖、逛城鎮、探地城，帶著燈芯點亮七盞聖燈；戰鬥在積木戰場上即時進行。', en: 'An original fantasy RPG: roam the overworld, visit towns, delve dungeons and relight seven sacred lamps. Battles play out in real time on a brick battlefield.' },
-    about:    { zh: '七盞聖燈熄滅，黑霧吞沒燈環大陸。你是晨鐘村燈守的孩子，一路結識騎士、醫者、術士、盜賊、武鬥家與吟遊詩人，走過九個區域、八座地城。戰鬥中夥伴自動普攻，你負責放招、集火、用道具，也能隨時暫停下令；每人可設定手動／自動／省魔方針。', en: 'The seven lamps have gone dark and a mist swallows the land. As the child of the lamp-keepers you recruit a knight, healer, mage, thief, monk and bard across nine regions and eight dungeons. In battle your party attacks on its own while you cast skills, pick focus targets and use items, pausing any time; each member can be set to manual, auto or MP-saving.' },
+    title:    { zh: '星痕勇者 積木版', en: 'Star-Marked Hero (Brick Edition)' },
+    tagline:  { zh: '原創王道 RPG：手上浮現星痕的那天，你成了全國通緝的「禍星之子」。走大地圖、逛城鎮、探地城，戰鬥在有高低地形的積木戰場上即時進行。', en: 'An original classic RPG: the day a star mark appears on your hand, the kingdom brands you a traitor. Roam the overworld, towns and dungeons; battles play out in real time on brick battlefields with high ground.' },
+    about:    { zh: '十六歲生日那天，你的左手浮現了初代勇者的星痕，國王卻在宰相的進言下把你打入地牢。與見習騎士洛恩逃出城後，你一路被黑鴉騎士團追捕，從七隻發狂的守護獸手中取回星徽，結識 13 位夥伴，還能收服怪獸同行——直到發現這趟旅程背後的真相。戰鬥中夥伴自動普攻，你負責放招、集火、用道具，也能隨時暫停下令。', en: 'On your sixteenth birthday the first hero’s star mark appears on your hand, yet the king, swayed by his chancellor, throws you in the dungeon. Escaping with a young knight, you are hunted across the land while recovering seven star crests from maddened guardian beasts, meeting 13 companions and taming monsters along the way, until you learn the truth behind your journey. In battle your party attacks on its own while you cast skills, pick focus targets and use items, pausing any time.' },
     controls: { zh: '方向鍵／WASD 走路（或點地面），Enter 調查，Esc 選單。戰鬥：點招式或按 1–4／Q–R／A–F／Z–V 放招，點敵人集火，空白鍵暫停，I 道具。觸控有方向鍵。', en: 'Arrows/WASD to walk (or click the ground), Enter to interact, Esc for the menu. Battle: click skills or press 1–4 / Q–R / A–F / Z–V, click an enemy to focus it, Space to pause, I for items. Touch d-pad on phones.' },
   },
   {
